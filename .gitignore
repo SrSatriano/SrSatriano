@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

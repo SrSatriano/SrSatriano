@@ -3,24 +3,27 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/banner.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/banner.svg" /><img src="assets/dark/banner.svg" alt="Matheus Rodrigues Satriano: back-end, sistemas quant, IA local e infraestrutura soberana" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/banner.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/banner.svg" /><img src="assets/dark/banner.svg" alt="Matheus Rodrigues Satriano: engenharia back-end, sistemas quant, IA local e cibersegurança por design" width="100%" /></picture>
 
 <br/><br/>
 
 <a href="https://lhnnexus.com/pt"><img src="https://img.shields.io/badge/LHN_Nexus-lhnnexus.com-0d9488?style=for-the-badge&logo=vercel&logoColor=white" alt="LHN Nexus em lhnnexus.com" /></a>
-<a href="https://srsatriano.github.io/portfolio-matheus-satriano/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-online-0891b2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio online" /></a>
-<a href="https://github.com/SrSatriano?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-45_p%C3%BAblicos-181717?style=for-the-badge&logo=github" alt="Repositórios no GitHub" /></a>
+<a href="https://srsatriano.github.io/portfolio-matheus-satriano/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-interativo-0891b2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio interativo" /></a>
+<a href="https://github.com/SrSatriano?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-46_p%C3%BAblicos-181717?style=for-the-badge&logo=github" alt="Repositórios no GitHub" /></a>
 <a href="https://www.linkedin.com/in/matheus-rodrigues-satriano"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:matheussatriano@hotmail.com"><img src="https://img.shields.io/badge/E--mail-contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
 <br/><br/>
 
-<a href="#lhn-nexus"><img src="https://img.shields.io/badge/Em_destaque-Ecossistema_LHN_Nexus-0d9488?style=for-the-badge" alt="Em destaque: ecossistema LHN Nexus" /></a>
-<a href="#cortalive"><img src="https://img.shields.io/badge/Lan%C3%A7amento-CortaLive_Pro-db2777?style=for-the-badge" alt="Lançamento: CortaLive Pro" /></a>
+<a href="#protocolos"><img src="https://img.shields.io/badge/Fundamentos-7_Protocolos_AppSec-0284c7?style=for-the-badge" alt="7 Protocolos de Engenharia e Cibersegurança" /></a>
+<a href="#biblecinema"><img src="https://img.shields.io/badge/Novo-BibleCinemaOS_v1.11.0-d97706?style=for-the-badge" alt="Novo: BibleCinemaOS Studio Pro" /></a>
+<a href="#lhn-nexus"><img src="https://img.shields.io/badge/Ecossistema-LHN_Nexus-0d9488?style=for-the-badge" alt="Ecossistema LHN Nexus" /></a>
+<a href="#cortalive"><img src="https://img.shields.io/badge/Em_produ%C3%A7%C3%A3o-CortaLive_Pro-db2777?style=for-the-badge" alt="Em produção: CortaLive Pro" /></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/repos%20p%C3%BAblicos-45-22c55e?style=flat-square" alt="repos públicos: 45" />
+<img src="https://img.shields.io/badge/repos%20p%C3%BAblicos-46-10b981?style=flat-square" alt="repos públicos: 46" />
+<img src="https://img.shields.io/badge/protocolos%20AppSec-7-22d3ee?style=flat-square" alt="protocolos AppSec: 7" />
 <img src="https://img.shields.io/badge/frentes-7-38bdf8?style=flat-square" alt="frentes: 7" />
 <img src="https://img.shields.io/badge/linguagens-11-a78bfa?style=flat-square" alt="linguagens: 11" />
 <img src="https://img.shields.io/badge/CI%20no%20GitHub%20Actions-16-2dd4bf?style=flat-square" alt="CI no GitHub Actions: 16" />
@@ -29,7 +32,7 @@
 
 <br/><br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/terminal.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/terminal.svg" /><img src="assets/dark/terminal.svg" alt="Terminal: LHN Sovereign V90; C++, Rust, Python, TypeScript, Go, Kotlin; se o problema não precisa sair da máquina, ele roda local" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/terminal.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/terminal.svg" /><img src="assets/dark/terminal.svg" alt="Terminal: Protocolos de engenharia Zero Trust, LHN Sovereign V90, BibleCinemaOS Studio Pro e CortaLive Pro" width="100%" /></picture>
 
 </div>
 
@@ -39,21 +42,90 @@
 
 ## 👋 Sobre mim
 
-Sou **Matheus Rodrigues Satriano**, graduando em **Ciência da Computação** e desenvolvedor de software com foco em sistemas que exigem **controle, desempenho e clareza operacional**.
+Sou **Matheus Rodrigues Satriano**, graduando em **Ciência da Computação** e engenheiro de software focado em sistemas que exigem **controle, desempenho, segurança por design e clareza operacional**.
 
-Minha base é back-end, mas atuo em toda a stack quando isso melhora o produto: APIs, painéis web, motores de execução, apps Android, infraestrutura local, automação, telemetria e modelos de IA executados perto dos dados. Hoje conduzo o **ecossistema LHN Nexus** e o **CortaLive Pro**, e mantenho mais de 40 projetos abertos para estudo.
+Minha base é back-end, mas atuo em toda a stack quando isso fortalece o produto: APIs, painéis web, motores de baixa latência, estúdios desktop nativos, apps Android, infraestrutura local, telemetria e IA executada perto dos dados. Hoje conduzo o **ecossistema LHN Nexus**, o **BibleCinemaOS Studio Pro** e o **CortaLive Pro**, além de manter **46 repositórios públicos** documentados em português.
 
 | Área | Como isso vira código | Onde ver |
 |---|---|---|
-| ⚡ **Baixa latência** | C++20, Rust, SIMD/AVX-512, estruturas de dados e benchmarks | [Order Book](https://github.com/SrSatriano/ultra-low-latency-order-book-engine) · [AVX-512 Pricing](https://github.com/SrSatriano/avx512-options-pricing-engine) |
-| 🧠 **IA local** | RAG offline, Ollama, gateway de inferência e avaliação de LLMs | [Second Mind Vault](https://github.com/SrSatriano/local-rag-second-mind-vault) · [infergw](https://github.com/SrSatriano/distributed-ai-inference-cluster) |
-| 📈 **Mercado financeiro** | order book, precificação, risco, SMC, imposto na B3 e painéis operacionais | [LHN V90](https://github.com/SrSatriano/LHN-V90-IA) · [SMC Scanner](https://github.com/SrSatriano/smc-liquidity-scanner) |
-| 🌐 **Produto web** | Next.js, React, TypeScript, CSP e headers de segurança, i18n e deploy na Vercel | [lhnnexus.com](https://lhnnexus.com/pt) · [Portfólio](https://github.com/SrSatriano/portfolio-matheus-satriano) |
-| 🛠️ **Infraestrutura própria** | Docker, Ansible, eBPF, GitOps e logs comprimidos, sem dependência obrigatória de nuvem | [logroute](https://github.com/SrSatriano/high-compression-log-router) · [eBPF Tracer](https://github.com/SrSatriano/ebpf-latency-tracer-financial) |
-| 🇧🇷 **Soluções para o Brasil** | NF-e, IR na B3, vagas e finanças pessoais, com documentação e testes | [Fiscal OCR](https://github.com/SrSatriano/fiscal-data-ocr-engine) · [Vagas Alerta](https://github.com/SrSatriano/vagas-alerta) |
+| 🛡️ **Cibersegurança & Governança** | Anti-Vibe Coding, contratos antes de código, OWASP (Web/API/LLM/MASVS), DPAPI, RLS e TDD com casos hostis | [Protocolos](#protocolos) · [BibleCinemaOS](https://github.com/SrSatriano/BibleCinemaOS-Studio) |
+| ⚡ **Baixa latência** | C++20, Rust, SIMD/AVX-512, estruturas de dados, determinismo e benchmarks reproduzíveis | [Order Book](https://github.com/SrSatriano/ultra-low-latency-order-book-engine) · [AVX-512 Pricing](https://github.com/SrSatriano/avx512-options-pricing-engine) |
+| 🧠 **IA local & Guardrails** | RAG offline, Ollama, servidor MCP, avaliação adversarial e camada determinística de validação | [Second Mind Vault](https://github.com/SrSatriano/local-rag-second-mind-vault) · [Hallucination Trap](https://github.com/SrSatriano/cognitive-bias-hallucination-trap) |
+| 📈 **Mercado financeiro** | order book, precificação, Risk Engine + Kill-Switch, SMC, imposto na B3 e painéis operacionais | [LHN V90](https://github.com/SrSatriano/LHN-V90-IA) · [Tax-Loss B3](https://github.com/SrSatriano/tax-loss-harvesting-engine) |
+| 🌐 **Produto web & Desktop** | Next.js 15, TypeScript, CSP/headers *fail-closed*, PySide6/Windows nativo e deploy com CI | [lhnnexus.com](https://lhnnexus.com/pt) · [Portfólio](https://srsatriano.github.io/portfolio-matheus-satriano/) |
+| 🛠️ **Infraestrutura soberana** | Docker, Ansible, eBPF, GitOps e logs Zstd sem dependência obrigatória de nuvem | [logroute](https://github.com/SrSatriano/high-compression-log-router) · [Hypervisor AI](https://github.com/SrSatriano/hypervisor-ai-isolation) |
 
 > [!TIP]
-> **Princípio de engenharia:** se o problema não precisa sair da máquina, ele deve rodar localmente. A nuvem entra por necessidade técnica, não por hábito.
+> **Princípio de engenharia:** se o problema não precisa sair da máquina, ele nasce local — e nada vai para produção sem **contrato formal, teste hostil e trilha de auditoria**.
+
+---
+
+<a id="protocolos"></a>
+
+## 🛡️ Fundamentos de Engenharia, Cibersegurança & Governança
+
+Todo projeto que construo ou audito segue um conjunto explícito de **7 protocolos de domínio**, guiados por **Anti-Vibe Coding** (zero heurísticas cegas ou entregas *one-shot*), **Código Descartável sobre Contratos Imutáveis**, **TDD Estrito com Cenários de Abuso** e **Memórias Persistentes (`memorias/`)**.
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/protocols.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/protocols.svg" /><img src="assets/dark/protocols.svg" alt="Protocolos de Engenharia, Cibersegurança e Governança em 7 domínios e pipeline de 5 fases" width="100%" /></picture>
+
+</div>
+
+<br/>
+
+| Código | Domínio | Padrão & Compliance | Invariante Principal | Aplicado em |
+|:---:|---|---|---|---|
+| `P-01` | **SaaS Multi-Tenant & Cloud** | `OWASP Top 10 / API Security` | Isolamento estrito por tenant_id/RLS, webhooks HMAC-SHA256 idempotentes, rate limiting por tenant e criptografia AES-256-GCM. | [B2B SaaS Boilerplate](https://github.com/SrSatriano/enterprise-b2b-saas-boilerplate) · [Family Treasury](https://github.com/SrSatriano/family-treasury-dao-tracker) |
+| `P-02` | **Web & Front-End Zero-Trust** | `OWASP Web Top 10 · ARIA` | Zero Trust no cliente, anti-XSS com allowlist de protocolos, CSP/HSTS/nosniff, cookies HttpOnly + anti-CSRF e zero segredos no bundle. | [Portfólio](https://github.com/SrSatriano/portfolio-matheus-satriano) · [Multi-Channel Analytics](https://github.com/SrSatriano/multi-channel-analytics-dashboard) · [Vagas Alerta](https://github.com/SrSatriano/vagas-alerta) |
+| `P-03` | **Financeiro, Bancário & ACID** | `PCI-DSS v4.0 · ACID Ledger` | Partidas dobradas (soma zero), ledger append-only imutável, veto a ponto flutuante (Decimal/centavos), Idempotency-Key e bloqueio atômico. | [Tax-Loss Harvesting B3](https://github.com/SrSatriano/tax-loss-harvesting-engine) · [Fiscal Data OCR](https://github.com/SrSatriano/fiscal-data-ocr-engine) · [Cross-Border Ledger](https://github.com/SrSatriano/cross-border-ledger-fabric) |
+| `P-04` | **IA, Agentes & Trading Quant** | `OWASP LLM Top 10 · 5 Camadas` | Pipeline em 5 camadas com Risk Engine determinístico como gatekeeper, zero look-ahead bias, proteção anti-Prompt Injection e Kill-Switch. | [LHN Sovereign V90](https://github.com/SrSatriano/LHN-V90-IA) · [Order Book Engine](https://github.com/SrSatriano/ultra-low-latency-order-book-engine) · [AVX-512 Options Pricing](https://github.com/SrSatriano/avx512-options-pricing-engine) |
+| `P-05` | **Mobile Nativo (Android & iOS)** | `OWASP MASVS / MASTG` | MVVM/MVI com UI State selado, Android Keystore / iOS Keychain, FLAG_SECURE, Certificate Pinning, biometria criptográfica e Deep Links validados. | [LHN Android Apps](https://github.com/SrSatriano/lhn-android-apps) |
+| `P-06` | **Desktop Nativo (Win/Mac/Linux)** | `Menor Privilégio · DPAPI · RAII` | Zero UI Freeze com worker threads, gestão determinística RAII, bloqueio de Path Traversal e DLL Hijacking, DPAPI/Keychain e Auto-Update SHA-256. | [BibleCinemaOS Studio Pro](https://github.com/SrSatriano/BibleCinemaOS-Studio) · [CortaLive Básico](https://github.com/SrSatriano/CortaLive-Basico) · [OmniForge Studio](https://github.com/SrSatriano/omniforge-studio) |
+| `P-07` | **Jogos (Roblox / Luau 60 Hz)** | `Server Authority · --!strict` | Luau --!strict, Single-Script Architecture (SSA), Trove/Maid contra leaks, autoridade absoluta do servidor e defesa contra NaN, exploits e duping. | [Hypervisor AI Isolation](https://github.com/SrSatriano/hypervisor-ai-isolation) · [P2P Order Book Gossip](https://github.com/SrSatriano/p2p-orderbook-gossip) |
+
+<details>
+<summary><b>⚙️ Pipeline de 5 Fases & Governança Viva (<code>memorias/</code>)</b></summary>
+
+<br/>
+
+| Fase | Disciplina aplicada | Critério de saída |
+|:---:|---|---|
+| **01** | **Contratos & Esqueleto Primeiro** | Árvore de arquivos, interfaces, DTOs, schemas de validação e fronteiras de segurança aprovados antes da lógica |
+| **02** | **Blindagem, TDD & Testes de Abuso (Red)** | Testes unitários, concorrência e ataques simulados (XSS, cross-tenant, double-spend, `NaN`, path traversal) falhando de forma limpa |
+| **03** | **Implementação Defensiva (Green)** | Código explícito com *guard clauses*, *early returns*, menor privilégio e zero `catch` silenciado até a suíte ficar verde |
+| **04** | **Clean Code, Performance & Hardening** | Refatoração SOLID/KISS, linters/typecheck/SAST, auditoria de logs/segredos e conformidade de acessibilidade |
+| **05** | **Sincronização de Memórias (`memorias/`)** | Atualização de `01_historico_atualizacoes.md`, `02_backlog_melhorias.md` e `03_arquitetura_e_historia.md` |
+
+</details>
+
+---
+
+<a id="biblecinema"></a>
+
+## 🎬 BibleCinemaOS Studio Pro
+
+<div align="center">
+
+<a href="https://srsatriano.github.io/BibleCinemaOS-Studio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/biblecinema.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/biblecinema.svg" /><img src="assets/dark/biblecinema.svg" alt="BibleCinemaOS Studio Pro: estúdio desktop nativo para Windows com 8 mundos, MCP e segurança desktop auditada" width="100%" /></picture></a>
+
+<br/><br/>
+
+<a href="https://srsatriano.github.io/BibleCinemaOS-Studio/"><img src="https://img.shields.io/badge/P%C3%A1gina_oficial-ES_%7C_EN_%7C_PT-d97706?style=for-the-badge&logo=githubpages&logoColor=white" alt="Página oficial do BibleCinemaOS Studio Pro" /></a>
+<a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-Setup-1.11.0.exe"><img src="https://img.shields.io/badge/Instalador_Windows-v1.11.0_.exe-0284c7?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar instalador Windows do BibleCinemaOS Studio Pro" /></a>
+<a href="https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf"><img src="https://img.shields.io/badge/Manual_PDF-PT_(22_p%C3%A1gs)-16a34a?style=for-the-badge" alt="Manual oficial em português" /></a>
+<a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.11.0"><img src="https://img.shields.io/badge/Release_%26_SHA--256-v1.11.0-181717?style=for-the-badge&logo=github" alt="Notas da versão e hashes SHA-256" /></a>
+
+</div>
+
+**Software de estúdio desktop nativo para Windows (10/11)** voltado à produção de séries e episódios de cinema bíblico — do roteiro estruturado à entrega em **16:9, 9:16 e DaVinci Resolve (OTIO)**, com interface 100% em **Espanhol, Inglês e Português**.
+
+| Pilar | O que entrega na v1.11.0 |
+|---|---|
+| 🎥 **Produção completa** | 8 mundos temáticos, **Modo Simple** (história → proposta → filme com aprovação única de custo), trilha composta no PC e ferramentas livres integradas (Blender, Krita, Natron, OpenToonz, FreeMoCap) |
+| 🤖 **IA flexível & MCP** | Funciona sem chave de API via servidor **MCP** (assistente de IA), copiar/colar, **Ollama local** ou Google Gemini/Flow |
+| 🔒 **Hardening Desktop (P-06)** | Chaves cifradas pelo **Windows DPAPI** (e enviadas via header `x-goog-api-key`, nunca na URL), bloqueio de **Path Traversal (`../`)** em projetos e previews, upload restrito com `nosniff`, sandbox HTML/SVG e **SHA-256** nos releases |
+| ⚡ **Performance & A11y** | Inicialização do back-end **~4x mais rápida** (~13,8 s → ~3,6 s), contraste mínimo **WCAG 4.5:1** e nomes acessíveis auditados em 35 campos |
 
 ---
 
@@ -74,14 +146,14 @@ Minha base é back-end, mas atuo em toda a stack quando isso melhora o produto: 
 
 </div>
 
-O **LHN Nexus** é o portal que reúne as frentes de produto do grupo LHN em uma única experiência, publicada em **[lhnnexus.com](https://lhnnexus.com/pt)**. O lançamento oficial está marcado para **15 de fevereiro de 2027, às 00h (horário de Brasília)**; até lá, o site funciona como vitrine pública em modo seguro.
+O **LHN Nexus** é o portal que reúne as frentes de produto do grupo LHN em uma única experiência, publicada em **[lhnnexus.com](https://lhnnexus.com/pt)**. O lançamento oficial está marcado para **15 de fevereiro de 2027, às 00h (horário de Brasília)**; até lá, o site opera como vitrine pública em modo *fail-closed*.
 
 | Frente | O que entrega | Status |
 |---|---|---|
 | 🏛️ **[LHN Holding](https://lhnnexus.com/pt)** | visão institucional do grupo, pilares e governança das frentes | vitrine publicada |
 | 📊 **[LHN Finance](https://lhnnexus.com/pt/finance)** | mesa analítica com simuladores de alocação, dividendos e risco, além de portal de notícias | demonstração com dados ilustrativos |
 | 🤝 **[Nexus CRM](https://lhnnexus.com/pt/nexus)** | pipeline comercial com automação e arquitetura multiagente | demonstração · liberação no lançamento |
-| ✂️ **[CortaLive Pro](https://lhnnexus.com/pt/cortalive)** | gravação de lives, cortes verticais com IA e publicação agendada | **à venda** · [detalhes abaixo](#cortalive) |
+| ✂️ **[CortaLive Pro](https://lhnnexus.com/pt/cortalive)** | gravação de lives, cortes verticais com IA e publicação agendada | **em produção** · [detalhes abaixo](#cortalive) |
 
 <details>
 <summary><b>🔒 Engenharia por trás do site</b></summary>
@@ -112,14 +184,12 @@ O **LHN Nexus** é o portal que reúne as frentes de produto do grupo LHN em uma
 <br/><br/>
 
 <a href="https://github.com/SrSatriano/CortaLive-Basico/releases/latest"><img src="https://img.shields.io/badge/Baixar_o_B%C3%A1sico_1.0-gr%C3%A1tis-16a34a?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o CortaLive Básico 1.0, grátis" /></a>
-<a href="https://lhnnexus.com/pt/cortalive"><img src="https://img.shields.io/badge/Comprar%20o%20Pro%20%C2%B7%20R%24%20147%20com%20cupom-d97706?style=for-the-badge" alt="Comprar o Pro · R$ 147 com cupom" /></a>
+<a href="https://lhnnexus.com/pt/cortalive"><img src="https://img.shields.io/badge/Comprar%20o%20Pro%20%C2%B7%20R%24%20297-d97706?style=for-the-badge" alt="Comprar o Pro · R$ 297" /></a>
 <a href="https://github.com/SrSatriano/CortaLive-Basico"><img src="https://img.shields.io/badge/C%C3%B3digo-CortaLive--Basico-181717?style=for-the-badge&logo=github" alt="Código do CortaLive Básico" /></a>
 <a href="https://github.com/SrSatriano/CortaLive-Pro/releases/latest"><img src="https://img.shields.io/badge/Instaladores-CortaLive--Pro-db2777?style=for-the-badge&logo=github" alt="Instaladores do CortaLive Pro" /></a>
 
 </div>
 
-> [!TIP]
-> **Cupom `CORTA150`:** R$ 150 de desconto no Pro até 29/11 às 23:59 (Brasília). Sai por **R$ 147** à vista ou 12x de R$ 15,27 (preço cheio: R$ 297 ou 12x de R$ 30,68). No checkout, clique em “Aplicar cupom” e digite o código.
 
 **Você escolhe os canais; o CortaLive Pro grava a live, identifica os melhores momentos e publica o corte.** Ele cruza o volume do áudio com o movimento do chat para achar os picos, transcreve no seu PC com Whisper (o áudio não sai da máquina), deixa a IA dar nota de 0 a 10 e escrever título, legenda e hashtags, e corta em vertical com o rosto do streamer em cima, legenda palavra a palavra e crédito ao criador. Depois publica no TikTok, no YouTube Shorts e no Instagram Reels nos horários da sua grade. O **Básico**, grátis e de código aberto, faz a parte do corte com vídeos que você já gravou.
 
@@ -154,6 +224,11 @@ O CortaLive nasceu para o meu canal de cortes de games, o **Afiado Games**. Desd
 </tr>
 </table>
 
+<details>
+<summary><b>🖼️ Telas reais do CortaLive Pro e comparativo Básico × Pro</b></summary>
+
+<br/>
+
 <table>
 <tr>
 <td width="50%"><a href="https://lhnnexus.com/pt/cortalive"><img src="assets/cortalive/visao-geral.webp" alt="CortaLive Pro: visão geral com cortes por dia e próximos posts" width="100%" /></a><br/><sub><b>Visão geral:</b> gravando agora, cortes do dia, fila e próximos posts</sub></td>
@@ -167,6 +242,8 @@ O CortaLive nasceu para o meu canal de cortes de games, o **Afiado Games**. Desd
 
 <sub>Telas do programa com dados de demonstração no lugar dos canais reais.</sub>
 
+<br/>
+
 | | 🟢 [Básico](https://github.com/SrSatriano/CortaLive-Basico) | 🟠 [Pro](https://lhnnexus.com/pt/cortalive) |
 |---|:---:|:---:|
 | Corta vídeo ou live que você já gravou | ✅ | ✅ |
@@ -179,10 +256,12 @@ O CortaLive nasceu para o meu canal de cortes de games, o **Afiado Games**. Desd
 | Agenda, pausa por rede, métricas e análise | | ✅ |
 | Código aberto | ✅ MIT | |
 | Licença | livre | vitalícia, até 2 PCs · reembolso em 7 dias |
-| Preço | **grátis** | ~~R$ 297~~ **R$ 147**<br/><sub>com o cupom <code>CORTA150</code> até 29/11</sub> |
+| Preço | **grátis** | R$ 297<br/><sub>pagamento único</sub> |
 | Suporte | Issues | e-mail |
 
-<sub>Windows 10/11 (64 bits) · não precisa de placa de vídeo nem saber editar · IA opcional com a sua chave (Gemini, Vertex, Claude ou OpenAI); sem chave, ele escolhe só pelos picos · Pro: pagamento pela Cakto, ativação automática com o e-mail da compra · <a href="https://lhnnexus.com/pt/cortalive/instalar">guia de instalação</a></sub>
+<sub>Windows 10/11 (64 bits) · não precisa de placa de vídeo nem saber editar · IA opcional com a sua chave (Gemini, Vertex, Claude ou OpenAI); sem chave, ele escolhe só pelos picos · <a href="https://lhnnexus.com/pt/cortalive/instalar">guia de instalação</a></sub>
+
+</details>
 
 <br/>
 
@@ -192,27 +271,27 @@ O CortaLive nasceu para o meu canal de cortes de games, o **Afiado Games**. Desd
 
 <a href="#frente-quant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/quant.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/quant.svg" /><img src="assets/dark/nav/quant.svg" alt="Quant, trading e mercado: 8 projetos" width="24%" /></picture></a>
 <a href="#frente-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/ai.svg" /><img src="assets/dark/nav/ai.svg" alt="IA local, LLMs e avaliação: 6 projetos" width="24%" /></picture></a>
-<a href="#frente-media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/media.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/media.svg" /><img src="assets/dark/nav/media.svg" alt="Vídeo, áudio e criadores: 9 projetos" width="24%" /></picture></a>
+<a href="#frente-media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/media.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/media.svg" /><img src="assets/dark/nav/media.svg" alt="Vídeo, áudio e criadores: 10 projetos" width="24%" /></picture></a>
 <a href="#frente-product"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/product.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/product.svg" /><img src="assets/dark/nav/product.svg" alt="Produto, finanças BR e carreira: 6 projetos" width="24%" /></picture></a>
 <a href="#frente-web3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/web3.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/web3.svg" /><img src="assets/dark/nav/web3.svg" alt="Web3, identidade e segurança on-chain: 6 projetos" width="24%" /></picture></a>
 <a href="#frente-infra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/infra.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/infra.svg" /><img src="assets/dark/nav/infra.svg" alt="Infraestrutura, sistemas e observabilidade: 5 projetos" width="24%" /></picture></a>
 <a href="#frente-origins"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/origins.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/origins.svg" /><img src="assets/dark/nav/origins.svg" alt="Origens, estudos e sites: 5 projetos" width="24%" /></picture></a>
-<a href="#indice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/indice.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/indice.svg" /><img src="assets/dark/nav/indice.svg" alt="Índice A–Z: 45 projetos" width="24%" /></picture></a>
+<a href="#indice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav/indice.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/nav/indice.svg" /><img src="assets/dark/nav/indice.svg" alt="Índice A–Z: 46 projetos" width="24%" /></picture></a>
 
 <br/>
 
 <sub>
 <a href="#sobre">👋 Sobre</a> ·
+<a href="#protocolos">🛡️ Protocolos</a> ·
+<a href="#biblecinema">🎬 BibleCinemaOS</a> ·
 <a href="#lhn-nexus">🌐 LHN Nexus</a> ·
-<a href="#cortalive">✂️ CortaLive Pro</a> ·
+<a href="#cortalive">✂️ CortaLive</a> ·
 <a href="#em-numeros">📊 Em números</a> ·
 <a href="#lhn-sovereign-v90">🛰️ LHN V90</a> ·
 <a href="#destaques">⭐ Destaques</a> ·
 <a href="#catalogo">🗂️ Catálogo</a> ·
-<a href="#ecossistema">🔗 Mapa dos projetos</a> ·
-<a href="#por-onde-comecar">🧑‍💻 Por onde começar</a> ·
+<a href="#ecossistema">🔗 Mapa</a> ·
 <a href="#stack">🧰 Stack</a> ·
-<a href="#atividade">📈 Atividade</a> ·
 <a href="#contato">📬 Contato</a>
 </sub>
 
@@ -226,7 +305,7 @@ O CortaLive nasceu para o meu canal de cortes de games, o **Afiado Games**. Desd
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/overview.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/overview.svg" /><img src="assets/dark/overview.svg" alt="Resumo dos repositórios públicos" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/overview.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/overview.svg" /><img src="assets/dark/overview.svg" alt="Resumo dos repositórios públicos e protocolos AppSec" width="100%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/categories.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/categories.svg" /><img src="assets/dark/categories.svg" alt="Projetos por frente de trabalho" width="100%" /></picture>
 
@@ -249,17 +328,17 @@ O CortaLive nasceu para o meu canal de cortes de games, o **Afiado Games**. Desd
 <tr>
 <td width="52%" valign="top">
 
-**LHN Sovereign V90** é meu terminal quantitativo local para pesquisa, automação controlada e operação assistida em cripto.
+**LHN Sovereign V90** é meu terminal quantitativo local para pesquisa, automação controlada e operação assistida em cripto — desenhado sob o protocolo **P-04 (5 Camadas + Risk Engine Gatekeeper)**.
 
-Ele combina **FastAPI**, **Next.js**, integração com **Bybit V5** (REST + WebSocket), camadas de risco, workspace local e módulos de IA em Keras/TensorFlow. A ideia central: manter o operador no controle, reduzir dependências externas e deixar o sistema observável.
+Ele combina **FastAPI**, **Next.js**, integração com **Bybit V5** (REST + WebSocket com chaves sem permissão de saque), camadas determinísticas de risco, workspace local e módulos de IA em Keras/TensorFlow.
 
 | Camada | Papel |
 |---|---|
-| 🖥️ **Painel** | leitura de estado, parâmetros e operação |
-| 🔌 **API** | orquestração, configuração, risco, execução e integração |
-| ⚙️ **Core** | decisão, replay, backfill, radar, labeler e ciclo de treino |
-| 🧠 **IA local** | inferência e análise perto dos dados |
-| 🗄️ **Workspace** | persistência, auditoria, logs e artefatos |
+| 🖥️ **Painel** | leitura de estado, orderflow, parâmetros e operação |
+| 🔌 **API & Core** | orquestração, replay, backfill, radar, labeler e ciclo de treino |
+| 🛡️ **Risk Engine** | gatekeeper obrigatório: drawdown diário, margem, Fat-Finger e Kill-Switch |
+| 🧠 **IA local** | inferência e análise perto dos dados (zero vazamento de contexto) |
+| 🗄️ **Workspace** | persistência, reconciliação, auditoria e logs locais |
 | 📱 **Mirror** | painel remoto no Android ([lhn-android-apps](https://github.com/SrSatriano/lhn-android-apps)) |
 
 > **Licença:** PolyForm Noncommercial. O código é público para estudo, mas não é MIT.
@@ -276,7 +355,7 @@ Ele combina **FastAPI**, **Next.js**, integração com **Bybit V5** (REST + WebS
 <img src="https://img.shields.io/badge/FastAPI-9002-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI na porta 9002" />
 <img src="https://img.shields.io/badge/Next.js-9090-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js na porta 9090" />
 <img src="https://img.shields.io/badge/Bybit-V5-f7a600?style=flat-square" alt="Bybit V5" />
-<img src="https://img.shields.io/badge/IA-local-22c55e?style=flat-square" alt="IA local" />
+<img src="https://img.shields.io/badge/Risk_Engine-Gatekeeper-e11d48?style=flat-square" alt="Risk Engine Gatekeeper" />
 
 </td>
 </tr>
@@ -284,7 +363,7 @@ Ele combina **FastAPI**, **Next.js**, integração com **Bybit V5** (REST + WebS
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/lhn-architecture.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/lhn-architecture.svg" /><img src="assets/dark/lhn-architecture.svg" alt="Arquitetura do LHN Sovereign V90" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/lhn-architecture.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/lhn-architecture.svg" /><img src="assets/dark/lhn-architecture.svg" alt="Arquitetura em 5 camadas do LHN Sovereign V90" width="100%" /></picture>
 
 </div>
 
@@ -299,12 +378,12 @@ Uma seleção dos projetos mais representativos do meu trabalho. Cada card abre 
 <div align="center">
 
 <table>
-<tr><td width="50%"><a href="https://github.com/SrSatriano/CortaLive-Basico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/CortaLive-Basico.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/CortaLive-Basico.svg" /><img src="assets/dark/cards/CortaLive-Basico.svg" alt="CortaLive Básico: Versão 1.0.0, grátis e MIT: vídeos e lives gravadas viram cortes verticais para TikTok, Shorts e Reels, com picos de áudio, Whisper local e IA que dá nota aos melhores momentos." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/CortaLive-Pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/CortaLive-Pro.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/CortaLive-Pro.svg" /><img src="assets/dark/cards/CortaLive-Pro.svg" alt="CortaLive Pro: A versão completa do CortaLive (instaladores; código fechado): grava lives sozinho, cruza áudio e chat para achar os picos, corta em até 4K e publica nas redes. Posta no canal Afiado Games desde 18/11." width="100%" /></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/SrSatriano/lhn-android-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/lhn-android-apps.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/lhn-android-apps.svg" /><img src="assets/dark/cards/lhn-android-apps.svg" alt="LHN Android Apps: Dois apps Android nativos do ecossistema LHN: LHN Finanças (carteira offline-first com simuladores) e LHN Mirror (painel remoto do terminal LHN na rede local)." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/ultra-low-latency-order-book-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/ultra-low-latency-order-book-engine.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/ultra-low-latency-order-book-engine.svg" /><img src="assets/dark/cards/ultra-low-latency-order-book-engine.svg" alt="Order Book Engine: Motor de matching em C++20 com prioridade preço-tempo, cinco tipos de ordem, replay de sessões em CSV e benchmark de latência por operação. Só usa a biblioteca padrão." width="100%" /></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/SrSatriano/avx512-options-pricing-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/avx512-options-pricing-engine.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/avx512-options-pricing-engine.svg" /><img src="assets/dark/cards/avx512-options-pricing-engine.svg" alt="AVX-512 Options Pricing: Precificação de opções europeias em C++20: Black-Scholes-Merton com gregas e volatilidade implícita, kernel AVX-512 que precifica 8 opções por instrução e Monte Carlo multi-thread." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/local-rag-second-mind-vault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/local-rag-second-mind-vault.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/local-rag-second-mind-vault.svg" /><img src="assets/dark/cards/local-rag-second-mind-vault.svg" alt="Second Mind Vault: Pergunte aos seus documentos sem mandar nada para a nuvem. Indexa Markdown, texto, HTML e PDF num único SQLite, busca com BM25 + vetores e responde citando os trechos usados." width="100%" /></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/SrSatriano/distributed-ai-inference-cluster"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/distributed-ai-inference-cluster.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/distributed-ai-inference-cluster.svg" /><img src="assets/dark/cards/distributed-ai-inference-cluster.svg" alt="infergw: Inference Gateway: Junta várias máquinas com LLMs (PC com GPU, notebook, servidor vLLM) atrás de um único endereço compatível com a API da OpenAI e manda cada pedido para o worker certo." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/videoos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/videoos.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/videoos.svg" /><img src="assets/dark/cards/videoos.svg" alt="VideoOS: Editor local-first de vídeos curtos verticais: importa, aplica templates em lote, revisa renders FFmpeg e gera pacotes de publicação para Reels, TikTok e Shorts." width="100%" /></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/SrSatriano/fiscal-data-ocr-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/fiscal-data-ocr-engine.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/fiscal-data-ocr-engine.svg" /><img src="assets/dark/cards/fiscal-data-ocr-engine.svg" alt="Fiscal Data OCR: Extrai, valida e categoriza notas fiscais brasileiras: XML da NF-e/NFC-e, DANFE em PDF, nota de serviço em texto e fotos de cupom. Processa uma pasta e gera planilha por categoria." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/vagas-alerta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/vagas-alerta.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/vagas-alerta.svg" /><img src="assets/dark/cards/vagas-alerta.svg" alt="Vagas Alerta: Agregador local-first de vagas: coleta LinkedIn, Indeed, Glassdoor, Gupy, Vagas.com e páginas de companhias aéreas, remove duplicatas e avisa no Telegram só o que bate com seus filtros." width="100%" /></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/SrSatriano/high-compression-log-router"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/high-compression-log-router.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/high-compression-log-router.svg" /><img src="assets/dark/cards/high-compression-log-router.svg" alt="logroute: Recebe logs JSON por TCP, HTTP, arquivo ou stdin, separa por regras e grava cada destino em segmentos Zstd com rotação. Depois você consulta os segmentos pela linha de comando." width="100%" /></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/SrSatriano/BibleCinemaOS-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/BibleCinemaOS-Studio.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/BibleCinemaOS-Studio.svg" /><img src="assets/dark/cards/BibleCinemaOS-Studio.svg" alt="BibleCinemaOS Studio Pro: Estúdio desktop nativo para Windows (v1.11.0) para produção de séries e episódios de cinema bíblico: do roteiro estruturado à entrega em 16:9, 9:16 e DaVinci Resolve, em ES, EN e PT." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/CortaLive-Basico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/CortaLive-Basico.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/CortaLive-Basico.svg" /><img src="assets/dark/cards/CortaLive-Basico.svg" alt="CortaLive Básico: Versão 1.0.0, grátis e MIT: vídeos e lives gravadas viram cortes verticais para TikTok, Shorts e Reels, com picos de áudio, Whisper local e IA que dá nota aos melhores momentos." width="100%" /></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/SrSatriano/CortaLive-Pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/CortaLive-Pro.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/CortaLive-Pro.svg" /><img src="assets/dark/cards/CortaLive-Pro.svg" alt="CortaLive Pro: A versão completa do CortaLive (instaladores; código fechado): grava lives sozinho, cruza áudio e chat para achar os picos, corta em até 4K e publica nas redes. Posta no canal Afiado Games desde 18/11." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/lhn-android-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/lhn-android-apps.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/lhn-android-apps.svg" /><img src="assets/dark/cards/lhn-android-apps.svg" alt="LHN Android Apps: Dois apps Android nativos do ecossistema LHN: LHN Finanças (carteira offline-first com simuladores) e LHN Mirror (painel remoto do terminal LHN na rede local)." width="100%" /></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/SrSatriano/ultra-low-latency-order-book-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/ultra-low-latency-order-book-engine.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/ultra-low-latency-order-book-engine.svg" /><img src="assets/dark/cards/ultra-low-latency-order-book-engine.svg" alt="Order Book Engine: Motor de matching em C++20 com prioridade preço-tempo, cinco tipos de ordem, replay de sessões em CSV e benchmark de latência por operação. Só usa a biblioteca padrão." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/avx512-options-pricing-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/avx512-options-pricing-engine.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/avx512-options-pricing-engine.svg" /><img src="assets/dark/cards/avx512-options-pricing-engine.svg" alt="AVX-512 Options Pricing: Precificação de opções europeias em C++20: Black-Scholes-Merton com gregas e volatilidade implícita, kernel AVX-512 que precifica 8 opções por instrução e Monte Carlo multi-thread." width="100%" /></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/SrSatriano/local-rag-second-mind-vault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/local-rag-second-mind-vault.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/local-rag-second-mind-vault.svg" /><img src="assets/dark/cards/local-rag-second-mind-vault.svg" alt="Second Mind Vault: Pergunte aos seus documentos sem mandar nada para a nuvem. Indexa Markdown, texto, HTML e PDF num único SQLite, busca com BM25 + vetores e responde citando os trechos usados." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/distributed-ai-inference-cluster"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/distributed-ai-inference-cluster.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/distributed-ai-inference-cluster.svg" /><img src="assets/dark/cards/distributed-ai-inference-cluster.svg" alt="infergw: Inference Gateway: Junta várias máquinas com LLMs (PC com GPU, notebook, servidor vLLM) atrás de um único endereço compatível com a API da OpenAI e manda cada pedido para o worker certo." width="100%" /></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/SrSatriano/videoos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/videoos.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/videoos.svg" /><img src="assets/dark/cards/videoos.svg" alt="VideoOS: Editor local-first de vídeos curtos verticais: importa, aplica templates em lote, revisa renders FFmpeg e gera pacotes de publicação para Reels, TikTok e Shorts." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/fiscal-data-ocr-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/fiscal-data-ocr-engine.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/fiscal-data-ocr-engine.svg" /><img src="assets/dark/cards/fiscal-data-ocr-engine.svg" alt="Fiscal Data OCR: Extrai, valida e categoriza notas fiscais brasileiras: XML da NF-e/NFC-e, DANFE em PDF, nota de serviço em texto e fotos de cupom. Processa uma pasta e gera planilha por categoria." width="100%" /></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/SrSatriano/vagas-alerta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/vagas-alerta.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/vagas-alerta.svg" /><img src="assets/dark/cards/vagas-alerta.svg" alt="Vagas Alerta: Agregador local-first de vagas: coleta LinkedIn, Indeed, Glassdoor, Gupy, Vagas.com e páginas de companhias aéreas, remove duplicatas e avisa no Telegram só o que bate com seus filtros." width="100%" /></picture></a></td><td width="50%"><a href="https://github.com/SrSatriano/high-compression-log-router"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/high-compression-log-router.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/high-compression-log-router.svg" /><img src="assets/dark/cards/high-compression-log-router.svg" alt="logroute: Recebe logs JSON por TCP, HTTP, arquivo ou stdin, separa por regras e grava cada destino em segmentos Zstd com rotação. Depois você consulta os segmentos pela linha de comando." width="100%" /></picture></a></td></tr>
 </table>
 
 </div>
@@ -315,10 +394,10 @@ Uma seleção dos projetos mais representativos do meu trabalho. Cada card abre 
 
 ## 🗂️ Catálogo completo
 
-Todos os 45 repositórios públicos, agrupados por frente. À esquerda, o card (clique para abrir); à direita, os destaques técnicos, a stack, o status do CI e os links úteis.
+Todos os 46 repositórios públicos, agrupados por frente. À esquerda, o card (clique para abrir); à direita, os destaques técnicos, a stack, o status do CI e os links úteis.
 
 > [!NOTE]
-> **Selos nos cards:** `NOVO` lançado agora · `★ DESTAQUE` bom ponto de partida · `CI` testes no GitHub Actions · `ONLINE` tem site publicado · `MIT` / `POLYFORM NC` licença.
+> **Selos nos cards:** `NOVO` lançamento recente · `★ DESTAQUE` bom ponto de partida · `CI` testes no GitHub Actions · `ONLINE` tem site publicado · `MIT` / `POLYFORM NC` licença.
 
 <a id="frente-quant"></a>
 
@@ -576,13 +655,29 @@ Todos os 45 repositórios públicos, agrupados por frente. À esquerda, o card (
 
 <a id="frente-media"></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sections/media.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/sections/media.svg" /><img src="assets/dark/sections/media.svg" alt="Vídeo, áudio e criadores: 9 projetos" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sections/media.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/sections/media.svg" /><img src="assets/dark/sections/media.svg" alt="Vídeo, áudio e criadores: 10 projetos" width="100%" /></picture>
 
 <details open>
-<summary><b>🎬 Vídeo, áudio e criadores: ver os 9 projetos</b></summary>
+<summary><b>🎬 Vídeo, áudio e criadores: ver os 10 projetos</b></summary>
 <br/>
 
 <table>
+<tr>
+<td width="48%" valign="top"><a href="https://github.com/SrSatriano/BibleCinemaOS-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/BibleCinemaOS-Studio.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/BibleCinemaOS-Studio.svg" /><img src="assets/dark/cards/BibleCinemaOS-Studio.svg" alt="BibleCinemaOS Studio Pro: Estúdio desktop nativo para Windows (v1.11.0) para produção de séries e episódios de cinema bíblico: do roteiro estruturado à entrega em 16:9, 9:16 e DaVinci Resolve, em ES, EN e PT." width="100%" /></picture></a></td>
+<td valign="top">
+
+<h4><a href="https://github.com/SrSatriano/BibleCinemaOS-Studio">BibleCinemaOS Studio Pro</a></h4>
+<img src="https://img.shields.io/badge/licen%C3%A7a-Comercial-475569?style=flat-square" alt="Licença Comercial" /> 
+<ul>
+<li>8 mundos + Modo Simple, servidor MCP integrado e trilha composta localmente</li>
+<li>Hardening desktop: chaves cifradas no Windows DPAPI, bloqueio de Path Traversal e nosniff</li>
+<li>Manual oficial em PDF (ES/PT), pacotes assinados por SHA-256 e acessibilidade WCAG 4.5:1</li>
+</ul>
+<sub><b>Stack:</b> <code>Windows</code> <code>Python</code> <code>MCP</code> <code>DPAPI</code> <code>DaVinci Resolve</code></sub><br/>
+<sub><a href="https://github.com/SrSatriano/BibleCinemaOS-Studio">📂 Código</a> · <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio#readme">📖 README</a> · <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest">⬇️ Baixar</a> · <a href="https://srsatriano.github.io/BibleCinemaOS-Studio/">🌐 Site</a> · <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/commits">🕒 Commits</a> · <a href="https://github.com/SrSatriano/BibleCinemaOS-Studio/issues">💬 Issues</a></sub>
+
+</td>
+</tr>
 <tr>
 <td width="48%" valign="top"><a href="https://github.com/SrSatriano/CortaLive-Basico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/CortaLive-Basico.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/cards/CortaLive-Basico.svg" /><img src="assets/dark/cards/CortaLive-Basico.svg" alt="CortaLive Básico: Versão 1.0.0, grátis e MIT: vídeos e lives gravadas viram cortes verticais para TikTok, Shorts e Reels, com picos de áudio, Whisper local e IA que dá nota aos melhores momentos." width="100%" /></picture></a></td>
 <td valign="top">
@@ -1152,7 +1247,7 @@ Todos os 45 repositórios públicos, agrupados por frente. À esquerda, o card (
 
 ## 🔗 Mapa dos projetos
 
-Cada frente orbita o LHN: os módulos isolam um problema (latência, risco, inferência, logs) para estudar e medir separado, e o que amadurece volta para o sistema principal.
+Cada frente orbita o LHN: os módulos isolam um problema (latência, risco, inferência, segurança, logs) para estudar e medir separado, e o que amadurece volta para os produtos principais.
 
 <div align="center">
 
@@ -1168,38 +1263,20 @@ Cada frente orbita o LHN: os módulos isolam um problema (latência, risco, infe
 
 | Se você quer ver… | Comece por | Por quê |
 |---|---|---|
+| 🛡️ **Engenharia & AppSec** | [Protocolos](#protocolos) → [BibleCinemaOS](https://github.com/SrSatriano/BibleCinemaOS-Studio) | DPAPI, anti-path-traversal, Zero Trust, TDD e memórias |
 | ⚡ **Performance e microestrutura** | [Order Book](https://github.com/SrSatriano/ultra-low-latency-order-book-engine) → [AVX-512 Pricing](https://github.com/SrSatriano/avx512-options-pricing-engine) | C++20 sem dependências, benchmarks e CI |
-| 🌐 **Um produto web publicado** | [lhnnexus.com](https://lhnnexus.com/pt) → [Portfólio](https://github.com/SrSatriano/portfolio-matheus-satriano) | Next.js 15, i18n, CSP e deploy na Vercel |
-| 🛰️ **Um sistema completo** | [LHN Sovereign V90](https://github.com/SrSatriano/LHN-V90-IA) → [LHN Android](https://github.com/SrSatriano/lhn-android-apps) | back-end, painel, risco, IA e app móvel |
-| 🧠 **IA local e privacidade** | [Second Mind Vault](https://github.com/SrSatriano/local-rag-second-mind-vault) → [infergw](https://github.com/SrSatriano/distributed-ai-inference-cluster) | RAG com citações e gateway OpenAI-compatível |
+| 🌐 **Um produto web publicado** | [lhnnexus.com](https://lhnnexus.com/pt) → [Portfólio](https://srsatriano.github.io/portfolio-matheus-satriano/) | Next.js, CSP *fail-closed*, contratos validados e testes |
+| 🛰️ **Um sistema completo** | [LHN Sovereign V90](https://github.com/SrSatriano/LHN-V90-IA) → [LHN Android](https://github.com/SrSatriano/lhn-android-apps) | back-end, painel, Risk Engine, IA e app móvel |
+| 🧠 **IA local e privacidade** | [Second Mind Vault](https://github.com/SrSatriano/local-rag-second-mind-vault) → [Hallucination Trap](https://github.com/SrSatriano/cognitive-bias-hallucination-trap) | RAG com citações e QA adversarial de LLMs |
 | 🇧🇷 **Produto para o Brasil** | [Fiscal OCR](https://github.com/SrSatriano/fiscal-data-ocr-engine) → [Tax-Loss B3](https://github.com/SrSatriano/tax-loss-harvesting-engine) | NF-e, DANFE e imposto de renda na B3 |
-| 🔔 **Ferramentas do dia a dia** | [Vagas Alerta](https://github.com/SrSatriano/vagas-alerta) → [RotaNorte](https://github.com/SrSatriano/rotanorte) | coleta, deduplicação, notas e alertas no Telegram |
-| ✂️ **Cortes para criadores** | [CortaLive Básico](https://github.com/SrSatriano/CortaLive-Basico) → [CortaLive Pro](https://lhnnexus.com/pt/cortalive) | live gravada vira corte vertical com legenda e IA |
-| 🎬 **Criação de conteúdo** | [VideoOS](https://github.com/SrSatriano/videoos) → [Channel Analytics](https://github.com/SrSatriano/multi-channel-analytics-dashboard) | edição em massa e métricas de canais |
+| 🎬 **Estúdios & criadores** | [BibleCinemaOS](https://srsatriano.github.io/BibleCinemaOS-Studio/) → [CortaLive Pro](https://lhnnexus.com/pt/cortalive) | produção desktop de cinema bíblico e cortes automáticos 9:16 |
 | 🦀 **Rust e sistemas** | [logroute](https://github.com/SrSatriano/high-compression-log-router) → [Terminal TUI](https://github.com/SrSatriano/unified-trading-super-terminal) | Zstd, CLI, Ratatui e testes |
-| ⛓️ **Web3** | [Identity Vault ZK](https://github.com/SrSatriano/identity-vault-zk-proofs) → [Honeypot Analyzer](https://github.com/SrSatriano/honeypot-rugpull-analyzer) | provas Groth16 e análise de contratos |
-
-<details>
-<summary><b>💡 Como rodar qualquer projeto</b></summary>
-
-<br/>
-
-Todos os repositórios têm README em português com pré-requisitos, instalação, configuração e testes. O caminho costuma ser o mesmo:
-
-```bash
-git clone https://github.com/SrSatriano/<repositorio>.git
-cd <repositorio>
-# siga a seção "Instalação e execução" do README
-```
-
-Projetos com selo **CI** rodam os testes a cada push; clique no selo para ver a última execução no GitHub Actions.
-
-</details>
+| ⛓️ **Web3** | [Identity Vault ZK](https://github.com/SrSatriano/identity-vault-zk-proofs) → [Honeypot Analyzer](https://github.com/SrSatriano/honeypot-rugpull-analyzer) | provas Groth16 e análise estática de contratos |
 
 <a id="indice"></a>
 
 <details>
-<summary><b>📇 Índice A–Z: todos os 45 projetos em uma tabela</b></summary>
+<summary><b>📇 Índice A–Z: todos os 46 projetos em uma tabela</b></summary>
 
 <br/>
 
@@ -1219,6 +1296,7 @@ Projetos com selo **CI** rodam os testes a cada push; clique no selo para ver a 
 | [Hallucination Trap](https://github.com/SrSatriano/cognitive-bias-hallucination-trap) | 🧠 IA local | Python | Suíte de testes adversariais para LLMs | [código](https://github.com/SrSatriano/cognitive-bias-hallucination-trap) |
 | [Voice Cloning TTS Gateway](https://github.com/SrSatriano/voice-cloning-tts-api-gateway) | 🧠 IA local | Python | API self-hosted de síntese e clonagem de voz | [código](https://github.com/SrSatriano/voice-cloning-tts-api-gateway) |
 | [Viral Trend Predictor](https://github.com/SrSatriano/viral-trend-sentiment-predictor) | 🧠 IA local | Python | Cruza volume, sentimento e histórico para achar tendências cedo | [código](https://github.com/SrSatriano/viral-trend-sentiment-predictor) |
+| [BibleCinemaOS Studio Pro](https://github.com/SrSatriano/BibleCinemaOS-Studio) | 🎬 Vídeo & criadores | Instalador | 🔥 **Novo.** Estúdio desktop nativo para Windows (v1.11.0) para produção de séries e episódios de cinema bíblico | [código](https://github.com/SrSatriano/BibleCinemaOS-Studio) · [🌐](https://srsatriano.github.io/BibleCinemaOS-Studio/) |
 | [CortaLive Básico](https://github.com/SrSatriano/CortaLive-Basico) | 🎬 Vídeo & criadores | Python | 🔥 **Novo.** Versão 1.0.0, grátis e MIT | [código](https://github.com/SrSatriano/CortaLive-Basico) · [🌐](https://lhnnexus.com/pt/cortalive) |
 | [CortaLive Pro](https://github.com/SrSatriano/CortaLive-Pro) | 🎬 Vídeo & criadores | Instalador | 🔥 **Novo.** A versão completa do CortaLive (instaladores; código fechado) | [código](https://github.com/SrSatriano/CortaLive-Pro) · [🌐](https://lhnnexus.com/pt/cortalive) |
 | [VideoOS](https://github.com/SrSatriano/videoos) | 🎬 Vídeo & criadores | Python | Editor local-first de vídeos curtos verticais | [código](https://github.com/SrSatriano/videoos) · ✅ CI |
@@ -1257,7 +1335,7 @@ Projetos com selo **CI** rodam os testes a cada push; clique no selo para ver a 
 
 <a id="stack"></a>
 
-## 🧰 Stack
+## 🧰 Stack & Segurança
 
 <div align="center">
 
@@ -1288,46 +1366,27 @@ Projetos com selo **CI** rodam os testes a cada push; clique no selo para ver a 
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/OWASP_Top_10-Web_%7C_API_%7C_LLM_%7C_MASVS-0f172a?style=flat-square&logo=owasp&logoColor=white" alt="OWASP Top 10" />
+<img src="https://img.shields.io/badge/Zero_Trust-CSP_%7C_RLS_%7C_DPAPI-0d9488?style=flat-square" alt="Zero Trust" />
+<img src="https://img.shields.io/badge/TDD-Red--Green--Refactor-16a34a?style=flat-square" alt="TDD" />
+<img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-7c3aed?style=flat-square" alt="MCP" />
 <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20" />
 <img src="https://img.shields.io/badge/AVX--512-512BD4?style=flat-square&logo=intel&logoColor=white" alt="AVX-512" />
 <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
 <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
 <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
 <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
-<img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
 <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
 <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" />
 <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
 <img src="https://img.shields.io/badge/eBPF-000000?style=flat-square" alt="eBPF" />
-<img src="https://img.shields.io/badge/QEMU%2FKVM-FF6600?style=flat-square&logo=qemu&logoColor=white" alt="QEMU/KVM" />
 <img src="https://img.shields.io/badge/Zstd-5A5A5A?style=flat-square" alt="Zstd" />
-<img src="https://img.shields.io/badge/libp2p-000000?style=flat-square" alt="libp2p" />
 <img src="https://img.shields.io/badge/Bybit_V5-F7A600?style=flat-square" alt="Bybit V5" />
-<img src="https://img.shields.io/badge/MetaTrader_5-0B6BB4?style=flat-square" alt="MetaTrader 5" />
-<img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
-<img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black" alt="Hardhat" />
-<img src="https://img.shields.io/badge/Circom-ZK-6d28d9?style=flat-square" alt="Circom, ZK" />
-<img src="https://img.shields.io/badge/Hyperledger_Fabric-2F2F72?style=flat-square&logo=hyperledger&logoColor=white" alt="Hyperledger Fabric" />
+<img src="https://img.shields.io/badge/Luau_--!strict-00A2FF?style=flat-square&logo=roblox&logoColor=white" alt="Luau strict" />
+<img src="https://img.shields.io/badge/Circom-ZK-6d28d9?style=flat-square" alt="Circom ZK" />
 
 </div>
-
-<details>
-<summary><b>🧪 Como eu construo</b></summary>
-
-<br/>
-
-| Camada | Preferência técnica |
-|---|---|
-| **Core** | código mensurável, explícito e testável; benchmark antes de otimizar |
-| **API** | contratos simples, FastAPI, OpenAPI e validação com Pydantic |
-| **Interface** | Next.js, TUI em Rust, Jetpack Compose ou PySide6, conforme quem vai usar |
-| **Dados** | SQLite (com FTS5 e WAL) quando basta, PostgreSQL e Redis quando a carga pede |
-| **IA** | modelos open source, RAG offline, avaliação contra baseline e nada de promessa que o modelo não cumpre |
-| **Operação** | logs úteis, health checks, Docker Compose, CI no GitHub Actions e README em português |
-
-</details>
 
 ---
 
@@ -1347,7 +1406,7 @@ Projetos com selo **CI** rodam os testes a cada push; clique no selo para ver a 
 </picture>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=SrSatriano&theme=default&hide_border=true" />
-  <img height="180" src="https://streak-stats.demolab.com/?user=SrSatriano&theme=tokyonight&hide_border=true&background=0f172a&ring=22c55e&fire=38bdf8&currStreakLabel=38bdf8" alt="Sequência de contribuições no GitHub" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=SrSatriano&theme=tokyonight&hide_border=true&background=070b14&ring=10b981&fire=22d3ee&currStreakLabel=22d3ee" alt="Sequência de contribuições no GitHub" />
 </picture>
 
 </div>
@@ -1362,8 +1421,8 @@ Projetos com selo **CI** rodam os testes a cada push; clique no selo para ver a 
 
 <table>
   <tr><td align="center">🛰️</td><td><strong>LHN Nexus</strong></td><td><a href="https://lhnnexus.com/pt">lhnnexus.com</a></td></tr>
+  <tr><td align="center">🎬</td><td><strong>BibleCinemaOS</strong></td><td><a href="https://srsatriano.github.io/BibleCinemaOS-Studio/">srsatriano.github.io/BibleCinemaOS-Studio</a></td></tr>
   <tr><td align="center">🌐</td><td><strong>Portfólio</strong></td><td><a href="https://srsatriano.github.io/portfolio-matheus-satriano/">srsatriano.github.io/portfolio-matheus-satriano</a></td></tr>
-  <tr><td align="center">🎬</td><td><strong>Satriano Studio</strong></td><td><a href="https://srsatriano.github.io/satriano-studio/">srsatriano.github.io/satriano-studio</a></td></tr>
   <tr><td align="center">🐙</td><td><strong>GitHub</strong></td><td><a href="https://github.com/SrSatriano">github.com/SrSatriano</a></td></tr>
   <tr><td align="center">💼</td><td><strong>LinkedIn</strong></td><td><a href="https://www.linkedin.com/in/matheus-rodrigues-satriano">linkedin.com/in/matheus-rodrigues-satriano</a></td></tr>
   <tr><td align="center">🧑‍💻</td><td><strong>g.dev</strong></td><td><a href="https://g.dev/satriano">g.dev/satriano</a></td></tr>
@@ -1376,9 +1435,9 @@ Projetos com selo **CI** rodam os testes a cada push; clique no selo para ver a 
 
 <br/><br/>
 
-**Disponível para oportunidades e parcerias em back-end, sistemas quantitativos, IA aplicada e produtos web, além de colaborações open source.**
+**Disponível para oportunidades e parcerias em back-end, sistemas quantitativos, IA aplicada, segurança de aplicações e produtos web/desktop.**
 
-<sub>Atualizado em 22 nov 2026 · visuais gerados por <a href="scripts/build_profile.py"><code>scripts/build_profile.py</code></a> a partir de <a href="data/projects.json"><code>data/projects.json</code></a> · tema claro e escuro automáticos</sub>
+<sub>Atualizado em 22 dez 2026 · visuais gerados por <a href="scripts/build_profile.py"><code>scripts/build_profile.py</code></a> com contratos validados e suíte <code>pytest</code> · <a href="SECURITY.md">SECURITY.md</a> · <a href="memorias/03_arquitetura_e_historia.md">memorias/</a></sub>
 
 <br/><br/>
 

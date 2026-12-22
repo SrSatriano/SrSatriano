@@ -1,6 +1,6 @@
 {
   "owner": "SrSatriano",
-  "updated": "2026-11-22",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "quant",
@@ -361,6 +361,32 @@
         "Python",
         "scikit-learn",
         "PostgreSQL"
+      ]
+    },
+    {
+      "name": "BibleCinemaOS-Studio",
+      "cat": "media",
+      "lang": "Instalador",
+      "no_lang": true,
+      "featured": true,
+      "new": true,
+      "license": "Comercial",
+      "created": "2026-12-02",
+      "demo": "https://srsatriano.github.io/BibleCinemaOS-Studio/",
+      "download": "https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest",
+      "title": "BibleCinemaOS Studio Pro",
+      "summary": "Estúdio desktop nativo para Windows (v1.11.0) para produção de séries e episódios de cinema bíblico: do roteiro estruturado à entrega em 16:9, 9:16 e DaVinci Resolve, em ES, EN e PT.",
+      "highlights": [
+        "8 mundos + Modo Simple, servidor MCP integrado e trilha composta localmente",
+        "Hardening desktop: chaves cifradas no Windows DPAPI, bloqueio de Path Traversal e nosniff",
+        "Manual oficial em PDF (ES/PT), pacotes assinados por SHA-256 e acessibilidade WCAG 4.5:1"
+      ],
+      "stack": [
+        "Windows",
+        "Python",
+        "MCP",
+        "DPAPI",
+        "DaVinci Resolve"
       ]
     },
     {
@@ -997,5 +1023,218 @@
       "youtube": "https://www.youtube.com/@AfiadoGames",
       "instagram": "https://www.instagram.com/afiadogames/"
     }
-  }
+  },
+  "biblecinema": {
+    "version": "v1.11.0",
+    "site": "https://srsatriano.github.io/BibleCinemaOS-Studio/",
+    "repo": "https://github.com/SrSatriano/BibleCinemaOS-Studio",
+    "installer": "https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-Setup-1.11.0.exe",
+    "portable": "https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-v1.11.0-Windows.zip",
+    "manual_pt": "https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf",
+    "manual_es": "https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf",
+    "release_notes": "https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.11.0"
+  },
+  "protocols": [
+    {
+      "id": "saas",
+      "code": "P-01",
+      "title": "SaaS Multi-Tenant & Cloud",
+      "short": "SaaS Multi-Tenant",
+      "standard": "OWASP Top 10 / API Security",
+      "color": "#38bdf8",
+      "color_light": "#0284c7",
+      "icon": "layers",
+      "summary": "Isolamento estrito por tenant_id/RLS, webhooks HMAC-SHA256 idempotentes, rate limiting por tenant e criptografia AES-256-GCM.",
+      "invariants": [
+        "Toda query, chave Redis, fila e bucket exige tenant_id validado pela sessão no servidor (zero cross-tenant leakage)",
+        "Webhooks de billing validam assinatura HMAC-SHA256, timestamp anti-replay e event_id idempotente",
+        "Rate limiting por IP, usuário e organização (anti-noisy-neighbor) + senhas em Argon2id/bcrypt"
+      ],
+      "tests": [
+        "Cross-Tenant Abuse Tests: Tenant A tentando ler/editar/deletar recurso do Tenant B → 403/404 obrigatório",
+        "Reenvio duplicado de webhooks de pagamento provando idempotência"
+      ],
+      "repos": [
+        "enterprise-b2b-saas-boilerplate",
+        "family-treasury-dao-tracker"
+      ]
+    },
+    {
+      "id": "web",
+      "code": "P-02",
+      "title": "Web & Front-End Zero-Trust",
+      "short": "Web Zero-Trust",
+      "standard": "OWASP Web Top 10 · ARIA",
+      "color": "#2dd4bf",
+      "color_light": "#0d9488",
+      "icon": "shield",
+      "summary": "Zero Trust no cliente, anti-XSS com allowlist de protocolos, CSP/HSTS/nosniff, cookies HttpOnly + anti-CSRF e zero segredos no bundle.",
+      "invariants": [
+        "Proibido HTML cru sem sanitização; URLs dinâmicas restritas à allowlist (https:, http:, mailto:)",
+        "Headers de segurança (CSP, HSTS, X-Content-Type-Options: nosniff, X-Frame-Options: DENY, Referrer-Policy)",
+        "Tokens nunca em localStorage; Error Boundaries explícitos, early returns e semântica HTML5/WCAG"
+      ],
+      "tests": [
+        "Testes de abuso com payloads XSS (javascript:, data:, tags <script>), strings gigantes e estados nulos",
+        "Typecheck estrito, lint, validação de contratos e auditoria de dependências no CI"
+      ],
+      "repos": [
+        "portfolio-matheus-satriano",
+        "multi-channel-analytics-dashboard",
+        "vagas-alerta"
+      ]
+    },
+    {
+      "id": "fintech",
+      "code": "P-03",
+      "title": "Financeiro, Bancário & ACID",
+      "short": "FinTech & ACID",
+      "standard": "PCI-DSS v4.0 · ACID Ledger",
+      "color": "#fbbf24",
+      "color_light": "#b45309",
+      "icon": "bank",
+      "summary": "Partidas dobradas (soma zero), ledger append-only imutável, veto a ponto flutuante (Decimal/centavos), Idempotency-Key e bloqueio atômico.",
+      "invariants": [
+        "Contabilidade por partidas dobradas (Σ débitos − Σ créditos = 0) sem sobrescrita direta de saldo",
+        "Veto total a float/double para dinheiro: apenas Decimal/BigDecimal ou int64 em centavos com arredondamento Half-Even",
+        "SELECT FOR UPDATE / SERIALIZABLE contra double-spending + Idempotency-Key e logs mascarados sem PAN/CVV"
+      ],
+      "tests": [
+        "Concorrência hostil: múltiplas threads sacando o mesmo saldo provando impossibilidade de saldo negativo",
+        "Valores negativos, overflow numérico e reenvio idempotente com mesma chave"
+      ],
+      "repos": [
+        "tax-loss-harvesting-engine",
+        "fiscal-data-ocr-engine",
+        "cross-border-ledger-fabric"
+      ]
+    },
+    {
+      "id": "quant-ai",
+      "code": "P-04",
+      "title": "IA, Agentes & Trading Quant",
+      "short": "IA & Quant",
+      "standard": "OWASP LLM Top 10 · 5 Camadas",
+      "color": "#a78bfa",
+      "color_light": "#7c3aed",
+      "icon": "chip",
+      "summary": "Pipeline em 5 camadas com Risk Engine determinístico como gatekeeper, zero look-ahead bias, proteção anti-Prompt Injection e Kill-Switch.",
+      "invariants": [
+        "IA sugere; Risk Engine determinístico valida schema, margem, drawdown diário e trava Fat-Finger antes da execução",
+        "Zero look-ahead bias em backtests com fricção realista (taxas maker/taker, funding, latência e slippage)",
+        "API keys sem permissão de saque (Withdraw desativado), Heartbeat WebSocket, Cancel-on-Disconnect e Kill-Switch CLI"
+      ],
+      "tests": [
+        "Bloqueio pelo Risk Engine quando drawdown estoura ou LLM alucina lote/tool-call fora do schema",
+        "Simulação de flash crash, pacotes fora de ordem, prompt injection e desconexão abrupta"
+      ],
+      "repos": [
+        "LHN-V90-IA",
+        "ultra-low-latency-order-book-engine",
+        "avx512-options-pricing-engine",
+        "local-rag-second-mind-vault",
+        "cognitive-bias-hallucination-trap"
+      ]
+    },
+    {
+      "id": "mobile",
+      "code": "P-05",
+      "title": "Mobile Nativo (Android & iOS)",
+      "short": "Mobile MASVS",
+      "standard": "OWASP MASVS / MASTG",
+      "color": "#22c55e",
+      "color_light": "#16a34a",
+      "icon": "phone",
+      "summary": "MVVM/MVI com UI State selado, Android Keystore / iOS Keychain, FLAG_SECURE, Certificate Pinning, biometria criptográfica e Deep Links validados.",
+      "invariants": [
+        "Zero credenciais em texto claro: uso obrigatório de Android Keystore / EncryptedSharedPreferences ou iOS Keychain",
+        "Tráfego HTTP bloqueado (network_security_config / ATS), FLAG_SECURE no app switcher e biometria criptográfica",
+        "Ciclo de vida determinístico sem memory leaks e sanitização estrita de parâmetros em Deep/App Links"
+      ],
+      "tests": [
+        "Transições completas de UI State (Loading, Empty, Success, Error), modo offline e timeouts",
+        "Rejeição de payloads corrompidos e Deep Links maliciosos"
+      ],
+      "repos": [
+        "lhn-android-apps"
+      ]
+    },
+    {
+      "id": "desktop",
+      "code": "P-06",
+      "title": "Desktop Nativo (Win/Mac/Linux)",
+      "short": "Desktop RAII",
+      "standard": "Menor Privilégio · DPAPI · RAII",
+      "color": "#f472b6",
+      "color_light": "#db2777",
+      "icon": "server",
+      "summary": "Zero UI Freeze com worker threads, gestão determinística RAII, bloqueio de Path Traversal e DLL Hijacking, DPAPI/Keychain e Auto-Update SHA-256.",
+      "invariants": [
+        "Main/UI Thread livre de I/O pesado; todo handle de arquivo, socket e processo garantido via RAII",
+        "Canonicalização estrita de caminhos (bloqueio de ../../), zero shell concatenation e execução sem elevação UAC/sudo",
+        "Segredos somente no cofre do SO (Windows DPAPI / macOS Keychain / Linux Keyring) + verificação SHA-256"
+      ],
+      "tests": [
+        "Simulação de disco cheio, file lock, permissão negada e tentativas de Path Traversal via IPC/arquivos",
+        "Testes de concorrência em workers provando ausência de deadlocks e resource leaks"
+      ],
+      "repos": [
+        "BibleCinemaOS-Studio",
+        "CortaLive-Basico",
+        "omniforge-studio",
+        "videoos"
+      ]
+    },
+    {
+      "id": "games",
+      "code": "P-07",
+      "title": "Jogos (Roblox / Luau 60 Hz)",
+      "short": "Jogos & Luau",
+      "standard": "Server Authority · --!strict",
+      "color": "#fb923c",
+      "color_light": "#ea580c",
+      "icon": "gamepad",
+      "summary": "Luau --!strict, Single-Script Architecture (SSA), Trove/Maid contra leaks, autoridade absoluta do servidor e defesa contra NaN, exploits e duping.",
+      "invariants": [
+        "Cliente 100% hostil: dano, moeda, inventário e cooldown decididos exclusivamente no servidor",
+        "Sanitização de Remotes com typeof(), bloqueio de NaN (n == n), math.huge e negativos + rate limit por UserId",
+        "Validação espacial (Magnitude/Raycast), SetNetworkOwner(nil) e Session Locking anti-duping no DataStore"
+      ],
+      "tests": [
+        "Simulação de exploiters: injeção de nil, 0/0 (NaN), math.huge, quantidades negativas e spam de RemoteEvents",
+        "Fluxo CLI com Rojo, luau-lsp analyze, selene, stylua e suítes .spec.luau"
+      ],
+      "repos": [
+        "hypervisor-ai-isolation",
+        "p2p-orderbook-gossip"
+      ]
+    }
+  ],
+  "pipeline": [
+    {
+      "phase": "01",
+      "title": "Contratos & Esqueleto",
+      "detail": "Árvore de arquivos, interfaces, DTOs, schemas de validação e fronteiras de segurança antes de qualquer lógica."
+    },
+    {
+      "phase": "02",
+      "title": "Blindagem & TDD (Red)",
+      "detail": "Testes unitários, concorrência e casos de abuso (XSS, cross-tenant, NaN, path traversal, double-spend) antes do código."
+    },
+    {
+      "phase": "03",
+      "title": "Implementação Defensiva",
+      "detail": "Código mínimo, explícito e testável com guard clauses, early returns e isolamento de camadas até ficar verde."
+    },
+    {
+      "phase": "04",
+      "title": "Clean Code & Hardening",
+      "detail": "Refatoração SOLID/KISS, eliminação de gargalos, linters/typecheck, auditoria de logs/segredos e acessibilidade."
+    },
+    {
+      "phase": "05",
+      "title": "Memórias Persistentes",
+      "detail": "Governança viva em memorias/ (histórico de entregas, backlog de risco e manual arquitetural atualizado)."
+    }
+  ]
 }
