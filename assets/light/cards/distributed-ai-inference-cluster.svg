@@ -1,31 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="204" viewBox="0 0 460 204" role="img" aria-label="infergw: Inference Gateway: Junta várias máquinas com LLMs (PC com GPU, notebook, servidor vLLM) atrás de um único endereço compatível com a API da OpenAI e manda cada pedido para o worker certo.">
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="198" viewBox="0 0 468 198" role="img" aria-label="infergw · Inference Gateway: Gateway compatível com a API OpenAI que unifica múltiplas máquinas locais (GPU, CPU, Ollama, vLLM) sob um único endpoint, roteando requisições por modelo anunciado, ocupação de fila e tolerância a falhas.">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f7fb"/></linearGradient>
-<radialGradient id="glow" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.14"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#7c3aed" fill-opacity="0.32"/></pattern>
-<linearGradient id="fd" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<mask id="m"><rect width="460" height="204" fill="url(#fd)"/></mask>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fb"/></linearGradient>
+<radialGradient id="glow" cx="1" cy="0" r="0.85"><stop offset="0" stop-color="#0284c7" stop-opacity="0.11"/><stop offset="1" stop-color="#0284c7" stop-opacity="0"/></radialGradient>
 </defs>
-<rect x="0.5" y="0.5" width="459" height="203" rx="14" fill="url(#bg)" stroke="#d0d7de"/>
-<rect x="0.5" y="0.5" width="459" height="203" rx="14" fill="url(#glow)"/>
-<line x1="14" y1="1.2" x2="446" y2="1.2" stroke="#ffffff" stroke-opacity="0.8"/>
-<rect x="260" y="1" width="199" height="202" rx="14" fill="url(#dots)" mask="url(#m)"/>
-<rect x="0" y="20" width="4" height="164" rx="2" fill="#7c3aed"/>
-<rect x="20" y="16" width="30" height="30" rx="8" fill="#7c3aed" fill-opacity="0.14" stroke="#7c3aed" stroke-opacity="0.45"/>
-<g transform="translate(26.5 22.5) scale(0.708)" fill="none" stroke="#7c3aed" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></g>
-<text x="60" y="35" fill="#7c3aed" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">IA LOCAL</text>
-<rect x="368.1" y="21" width="73.9" height="19" rx="9.5" fill="#b45309" fill-opacity="0.13" stroke="#b45309" stroke-opacity="0.55"/><text x="405.0" y="34" text-anchor="middle" fill="#b45309" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700">★ DESTAQUE</text>
-<rect x="335.2" y="21" width="26.9" height="19" rx="9.5" fill="#059669" fill-opacity="0.13" stroke="#059669" stroke-opacity="0.55"/><text x="348.6" y="34" text-anchor="middle" fill="#059669" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700">CI</text>
-<rect x="293.6" y="21" width="35.5" height="19" rx="9.5" fill="#475569" fill-opacity="0.13" stroke="#475569" stroke-opacity="0.55"/><text x="311.4" y="34" text-anchor="middle" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700">MIT</text>
-<text x="22" y="74" fill="#0f172a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="700">infergw: Inference Gateway</text>
-<text x="22" y="93" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5">SrSatriano/distributed-ai-inference-cluster</text>
-<text x="22" y="117" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.4">Junta várias máquinas com LLMs (PC com GPU, notebook, servidor</text>
-<text x="22" y="134" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.4">vLLM) atrás de um único endereço compatível com a API da OpenAI e</text>
-<text x="22" y="151" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.4">manda cada pedido para o worker certo.</text>
-<line x1="20" y1="160" x2="440" y2="160" stroke="#d0d7de"/>
-<circle cx="28" cy="182" r="5.5" fill="#3572A5"/>
-<text x="39" y="186" fill="#1e293b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600">Python</text>
-<rect x="94.8" y="171" width="74.2" height="20" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="131.9" y="185" text-anchor="middle" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5">OpenAI API</text>
-<rect x="175.0" y="171" width="42.0" height="20" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="196.0" y="185" text-anchor="middle" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5">vLLM</text>
-<rect x="223.0" y="171" width="47.2" height="20" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="246.6" y="185" text-anchor="middle" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5">Ollama</text>
+<rect x="0.5" y="0.5" width="467" height="197" rx="13" fill="url(#bg)" stroke="#d5dde6"/>
+<rect x="0.5" y="0.5" width="467" height="197" rx="13" fill="url(#glow)"/>
+<line x1="14" y1="1.2" x2="454" y2="1.2" stroke="#ffffff" stroke-opacity="0.85"/>
+<rect x="0" y="18" width="3.5" height="162" rx="2" fill="#0284c7"/>
+<rect x="18" y="16" width="28" height="28" rx="7" fill="#0284c7" fill-opacity="0.14" stroke="#0284c7" stroke-opacity="0.45"/>
+<g transform="translate(24.5 22.5) scale(0.625)" fill="none" stroke="#0284c7" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></g>
+<text x="54" y="34" fill="#0284c7" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="1">IA LOCAL</text>
+<rect x="329.7" y="20" width="122.3" height="19" rx="9.5" fill="#0284c7" fill-opacity="0.12" stroke="#0284c7" stroke-opacity="0.5"/><text x="390.9" y="33" text-anchor="middle" fill="#0284c7" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="9.2" font-weight="700">OpenAI API · Failover</text>
+<rect x="296.9" y="20" width="26.9" height="19" rx="9.5" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.5"/><text x="310.3" y="33" text-anchor="middle" fill="#059669" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="9.2" font-weight="700">CI</text>
+<rect x="255.3" y="20" width="35.5" height="19" rx="9.5" fill="#475569" fill-opacity="0.12" stroke="#475569" stroke-opacity="0.5"/><text x="273.1" y="33" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="9.2" font-weight="700">MIT</text>
+<text x="20" y="72" fill="#090d16" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="700">infergw · Inference Gateway</text>
+<text x="20" y="90" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11">SrSatriano/distributed-ai-inference-cluster</text>
+<text x="20" y="113.0" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.2">Gateway compatível com a API OpenAI que unifica múltiplas máquinas</text>
+<text x="20" y="129.5" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.2">locais (GPU, CPU, Ollama, vLLM) sob um único endpoint, roteando</text>
+<text x="20" y="146.0" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.2">requisições por modelo anunciado, ocupação de fila e tolerância a falhas.</text>
+<line x1="18" y1="156" x2="450" y2="156" stroke="#d5dde6"/>
+<circle cx="26" cy="177" r="5" fill="#3572A5"/>
+<text x="37" y="181" fill="#1e293b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600">Python</text>
+<rect x="92.8" y="167" width="71.4" height="19" rx="5.5" fill="#f1f5f9" stroke="#cbd5e1"/><text x="128.6" y="180" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10">OpenAI API</text>
+<rect x="170.3" y="167" width="40.2" height="19" rx="5.5" fill="#f1f5f9" stroke="#cbd5e1"/><text x="190.4" y="180" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10">vLLM</text>
+<rect x="216.5" y="167" width="45.2" height="19" rx="5.5" fill="#f1f5f9" stroke="#cbd5e1"/><text x="239.1" y="180" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10">Ollama</text>
 </svg>

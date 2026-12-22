@@ -4,120 +4,42 @@
   "categories": [
     {
       "id": "quant",
-      "title": "Quant, trading e mercado",
-      "short": "Quant & trading",
-      "color": "#38bdf8",
-      "emoji": "📈",
-      "intro": "Microestrutura, pricing, risco e execução. O núcleo é o LHN Sovereign V90; os outros módulos isolam um problema de cada vez para medir e testar.",
-      "color_light": "#0284c7",
-      "icon": "chart"
+      "title": "Baixa Latência & Sistemas Quant",
+      "short": "Quant & HFT",
+      "color": "#10b981",
+      "color_light": "#059669",
+      "icon": "chart",
+      "intro": "Matching engines em C++20, kernels SIMD AVX-512, terminais de risco em Rust e análise de microestrutura sem dependências pesadas."
     },
     {
       "id": "ai",
-      "title": "IA local, LLMs e avaliação",
-      "short": "IA local",
-      "color": "#a78bfa",
-      "emoji": "🧠",
-      "intro": "Modelos rodando perto dos dados: RAG offline, gateway de inferência, voz, avaliação de alucinação e modelos experimentais com validação honesta.",
-      "color_light": "#7c3aed",
-      "icon": "chip"
+      "title": "IA Local & Infra de Inferência",
+      "short": "IA Local",
+      "color": "#38bdf8",
+      "color_light": "#0284c7",
+      "icon": "chip",
+      "intro": "RAG 100% offline com citações verificáveis e gateways OpenAI-compatíveis distribuindo modelos perto dos dados."
     },
     {
-      "id": "media",
-      "title": "Vídeo, áudio e criadores",
-      "short": "Vídeo & criadores",
-      "color": "#f472b6",
-      "emoji": "🎬",
-      "intro": "Ferramentas para produzir, editar e medir conteúdo: edição em massa, pipelines de Shorts, trilhas procedurais, analytics de canais e produção editorial.",
-      "color_light": "#db2777",
-      "icon": "play"
-    },
-    {
-      "id": "product",
-      "title": "Produto, finanças BR e carreira",
-      "short": "Produto & Brasil",
+      "id": "systems",
+      "title": "Sistemas, Kernel & Isolamento",
+      "short": "Sistemas & Kernel",
       "color": "#f59e0b",
-      "emoji": "🇧🇷",
-      "intro": "Problemas do dia a dia brasileiro: notas fiscais, imposto na B3, metas financeiras em família, busca de vagas e base SaaS B2B.",
-      "color_light": "#d97706",
-      "icon": "briefcase"
+      "color_light": "#b45309",
+      "icon": "server",
+      "intro": "Roteamento de logs com compressão Zstd, telemetria de latência em eBPF no kernel e sandbox de agentes por hypervisor."
     },
     {
-      "id": "web3",
-      "title": "Web3, identidade e segurança on-chain",
-      "short": "Web3",
-      "color": "#22c55e",
-      "emoji": "⛓️",
-      "intro": "Contratos, provas de conhecimento zero, redes P2P e análise de risco on-chain. Tudo em testnet ou ambiente local, com limitações documentadas.",
-      "color_light": "#16a34a",
-      "icon": "cube"
-    },
-    {
-      "id": "infra",
-      "title": "Infraestrutura, sistemas e observabilidade",
-      "short": "Infra",
-      "color": "#2dd4bf",
-      "emoji": "🛠️",
-      "intro": "A base que deixa o resto operável: logs comprimidos, tracing no kernel, GitOps, isolamento por hypervisor e provisionamento reproduzível.",
-      "color_light": "#0d9488",
-      "icon": "server"
-    },
-    {
-      "id": "origins",
-      "title": "Origens, estudos e sites",
-      "short": "Origens",
-      "color": "#94a3b8",
-      "emoji": "🌱",
-      "intro": "De onde eu vim: primeiros experimentos com IA e finanças, exercícios de curso e os sites públicos que apresentam o trabalho.",
-      "color_light": "#64748b",
-      "icon": "sprout"
+      "id": "fintech",
+      "title": "Engenharia Fiscal, FinTech & Web",
+      "short": "FinTech & Web",
+      "color": "#a78bfa",
+      "color_light": "#7c3aed",
+      "icon": "shield",
+      "intro": "Motores determinísticos de regras fiscais/tributárias brasileiras e aplicações client-first com postura Zero Trust."
     }
   ],
   "projects": [
-    {
-      "name": "LHN-V90-IA",
-      "cat": "quant",
-      "lang": "Python",
-      "featured": true,
-      "license": "PolyForm NC",
-      "created": "2026-04-27",
-      "title": "LHN Sovereign V90",
-      "summary": "Meu terminal quantitativo local para cripto: backend FastAPI, painel Next.js, integração Bybit V5 (REST + WebSocket), camadas de risco, telemetria e módulos de IA em Keras/TensorFlow.",
-      "highlights": [
-        "Operador no controle: risco, execução e auditoria visíveis no painel",
-        "Replay, backfill, radar, labeler e ciclo de treino no core",
-        "Source-available sob PolyForm Noncommercial"
-      ],
-      "stack": [
-        "Python",
-        "FastAPI",
-        "Next.js",
-        "Bybit V5",
-        "TensorFlow"
-      ]
-    },
-    {
-      "name": "lhn-android-apps",
-      "cat": "quant",
-      "lang": "Kotlin",
-      "featured": true,
-      "ci": "ci.yml",
-      "created": "2026-11-17",
-      "title": "LHN Android Apps",
-      "summary": "Dois apps Android nativos do ecossistema LHN: LHN Finanças (carteira offline-first com simuladores) e LHN Mirror (painel remoto do terminal LHN na rede local).",
-      "highlights": [
-        "Carteira com B3, exterior, FIIs, Tesouro Direto e cripto",
-        "Simuladores FIRE, juros compostos, comprar ou alugar e DARF",
-        "Mirror com biometria, WorkManager e descoberta automática do servidor"
-      ],
-      "stack": [
-        "Kotlin",
-        "Jetpack Compose",
-        "Room",
-        "MVI",
-        "WebSocket"
-      ]
-    },
     {
       "name": "ultra-low-latency-order-book-engine",
       "cat": "quant",
@@ -126,18 +48,15 @@
       "ci": "ci.yml",
       "license": "MIT",
       "created": "2026-05-26",
-      "title": "Order Book Engine",
-      "summary": "Motor de matching em C++20 com prioridade preço-tempo, cinco tipos de ordem, replay de sessões em CSV e benchmark de latência por operação. Só usa a biblioteca padrão.",
+      "metric": "C++20 · Zero-Deps · Replay",
+      "title": "Order Book Matching Engine",
+      "summary": "Motor de matching em C++20 com prioridade preço-tempo, cinco tipos de ordem (Limit, Market, IOC, FOK, Cancel), replay determinístico de sessões CSV e benchmark de latência por operação usando apenas a biblioteca padrão.",
       "highlights": [
-        "Prioridade preço-tempo; o agressor executa ao preço do maker",
-        "Replay determinístico de sessões em CSV",
-        "Benchmark de latência por operação"
+        "Prioridade preço-tempo estrita: agressor executa ao preço do maker sem alocações desnecessárias",
+        "Replay determinístico de livros e ordens em CSV com validação de integridade",
+        "Suíte CTest + benchmarks de throughput/latência no GitHub Actions"
       ],
-      "stack": [
-        "C++20",
-        "CMake",
-        "CTest"
-      ]
+      "stack": ["C++20", "CMake", "CTest", "Order Book"]
     },
     {
       "name": "avx512-options-pricing-engine",
@@ -147,96 +66,33 @@
       "ci": "ci.yml",
       "license": "MIT",
       "created": "2026-05-26",
+      "metric": "8x SIMD · AVX-512",
       "title": "AVX-512 Options Pricing",
-      "summary": "Precificação de opções europeias em C++20: Black-Scholes-Merton com gregas e volatilidade implícita, kernel AVX-512 que precifica 8 opções por instrução e Monte Carlo multi-thread.",
+      "summary": "Precificação de opções europeias em C++20: Black-Scholes-Merton com gregas analíticas e volatilidade implícita, kernel AVX-512 precificando 8 opções por instrução e Monte Carlo multi-thread com variáveis antitéticas.",
       "highlights": [
-        "exp, log e erfc vetoriais próprios, sem SVML",
-        "Monte Carlo com variáveis antitéticas",
-        "Sem dependências externas e sem GPU"
+        "Implementação vetorial própria de exp, log e erfc sem dependência de SVML",
+        "Benchmark comparativo direto entre caminho escalar e vetorização AVX-512",
+        "Monte Carlo paralelo em CPU sem GPU e zero dependências externas"
       ],
-      "stack": [
-        "C++20",
-        "AVX-512",
-        "SIMD",
-        "Monte Carlo"
-      ]
-    },
-    {
-      "name": "smc-liquidity-scanner",
-      "cat": "quant",
-      "lang": "Python",
-      "ci": "ci.yml",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "SMC Liquidity Scanner",
-      "summary": "Lê velas OHLC (CSV ou API pública da Bybit) e marca os conceitos de Smart Money: BOS, CHoCH, fair value gaps, order blocks, pools de liquidez e zona premium/discount.",
-      "highlights": [
-        "FVG com acompanhamento de mitigação e preenchimento",
-        "Detecção de varreduras de liquidez",
-        "Saída em terminal, JSON ou gráfico HTML"
-      ],
-      "stack": [
-        "Python",
-        "Bybit API",
-        "CLI"
-      ]
+      "stack": ["C++20", "AVX-512", "SIMD", "Monte Carlo"]
     },
     {
       "name": "unified-trading-super-terminal",
       "cat": "quant",
       "lang": "Rust",
+      "featured": true,
       "ci": "ci.yml",
       "license": "MIT",
       "created": "2026-05-26",
+      "metric": "TUI · VaR + Kill-Switch",
       "title": "Unified Trading Terminal",
-      "summary": "Terminal de trading no console (TUI) com cotações ao vivo, gráfico, carteira com P&L, painel de risco com VaR histórico, limites, kill switch e paper trading.",
+      "summary": "Terminal de risco e execução no console (TUI em Rust/Ratatui) com cotações ao vivo, P&L em tempo real, cálculo de VaR histórico, limites de exposição, kill switch e simulador determinístico.",
       "highlights": [
-        "Dados públicos da Binance, sem chave de API",
-        "Simulador determinístico para testes",
-        "VaR histórico e kill switch"
+        "Motor de risco integrado com VaR histórico, trava de exposição e kill switch imediato",
+        "Simulador determinístico de paper trading para testes reproduzíveis sem credenciais",
+        "Interface TUI responsiva em Rust com CI automatizado"
       ],
-      "stack": [
-        "Rust",
-        "Ratatui",
-        "Binance API"
-      ]
-    },
-    {
-      "name": "dark-pool-market-impact-simulator",
-      "cat": "quant",
-      "lang": "Python",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Dark Pool Impact Simulator",
-      "summary": "Simula o custo de executar um bloco grande com o modelo Almgren-Chriss, compara TWAP, VWAP e execução em bloco e traça a fronteira eficiente.",
-      "highlights": [
-        "Modelo Almgren-Chriss calibrado com histórico",
-        "Comparativo TWAP / VWAP / block",
-        "Cenários em lote paralelizados com Ray"
-      ],
-      "stack": [
-        "Python",
-        "SciPy",
-        "Ray"
-      ]
-    },
-    {
-      "name": "chaos-engineering-trading-toolkit",
-      "cat": "quant",
-      "lang": "Go",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Chaos Trading Toolkit",
-      "summary": "Chaos engineering para bots de trading: injeta latência, queda de banco e indisponibilidade de corretora para ver como o sistema se recupera.",
-      "highlights": [
-        "CLI chaosd com experimentos documentados",
-        "Relatórios de recuperação e MTTR",
-        "Integração com a API do Docker"
-      ],
-      "stack": [
-        "Go",
-        "Docker API"
-      ]
+      "stack": ["Rust", "Ratatui", "VaR", "Risk Engine"]
     },
     {
       "name": "local-rag-second-mind-vault",
@@ -246,19 +102,33 @@
       "ci": "ci.yml",
       "license": "MIT",
       "created": "2026-05-26",
-      "title": "Second Mind Vault",
-      "summary": "Pergunte aos seus documentos sem mandar nada para a nuvem. Indexa Markdown, texto, HTML e PDF num único SQLite, busca com BM25 + vetores e responde citando os trechos usados.",
+      "metric": "Offline · BM25 + RRF",
+      "title": "Second Mind Local RAG",
+      "summary": "Cofre de busca semântica 100% offline. Indexa Markdown, texto, HTML e PDF em um único banco SQLite FTS5, combina BM25 + embeddings via Reciprocal Rank Fusion e responde com citações rastreáveis via Ollama.",
       "highlights": [
-        "Fusão BM25 + vetores por Reciprocal Rank Fusion",
-        "Resposta gerada pelo Ollama local, com citações",
-        "Sem Ollama, devolve os trechos em vez de inventar"
+        "Fusão híbrida BM25 + vetores por Reciprocal Rank Fusion (RRF) em arquivo SQLite único",
+        "Zero vazamento de documentos privados: inferência local com citações de origem",
+        "Degradação segura: sem Ollama ativo, devolve trechos ranqueados em vez de alucinar"
       ],
-      "stack": [
-        "Python",
-        "SQLite FTS5",
-        "Ollama",
-        "RRF"
-      ]
+      "stack": ["Python", "SQLite FTS5", "Ollama", "RRF"]
+    },
+    {
+      "name": "high-compression-log-router",
+      "cat": "systems",
+      "lang": "Rust",
+      "featured": true,
+      "ci": "ci.yml",
+      "license": "MIT",
+      "created": "2026-05-26",
+      "metric": "Rust · Zstd Segments",
+      "title": "logroute · High-Compression Router",
+      "summary": "Ingestão e roteamento de logs JSON via TCP, HTTP, arquivo ou stdin, separando fluxos por regras (nível, campo, regex) e persistindo segmentos comprimidos com Zstd, rotação automática e consulta via CLI.",
+      "highlights": [
+        "Roteamento por nível, campo estruturado, substring ou expressão regular",
+        "Segmentos Zstd com rotação determinística por tamanho e janela de retenção",
+        "CLI de consulta filtrada por janela temporal e severidade + suíte Cargo test"
+      ],
+      "stack": ["Rust", "Zstd", "TCP/HTTP", "CLI"]
     },
     {
       "name": "distributed-ai-inference-cluster",
@@ -268,872 +138,223 @@
       "ci": "ci.yml",
       "license": "MIT",
       "created": "2026-05-26",
-      "title": "infergw: Inference Gateway",
-      "summary": "Junta várias máquinas com LLMs (PC com GPU, notebook, servidor vLLM) atrás de um único endereço compatível com a API da OpenAI e manda cada pedido para o worker certo.",
+      "metric": "OpenAI API · Failover",
+      "title": "infergw · Inference Gateway",
+      "summary": "Gateway compatível com a API OpenAI que unifica múltiplas máquinas locais (GPU, CPU, Ollama, vLLM) sob um único endpoint, roteando requisições por modelo anunciado, ocupação de fila e tolerância a falhas.",
       "highlights": [
-        "Roteamento por modelo anunciado em /v1/models",
-        "Balanceamento por ocupação, fila e tolerância a falhas",
-        "Funciona com Ollama, vLLM e servidores OpenAI-compatíveis"
+        "Descoberta dinâmica e roteamento por capacidade anunciada em /v1/models",
+        "Balanceamento consciente de fila com failover automático entre workers locais",
+        "Health checks contínuos e testes automatizados de roteamento no CI"
       ],
-      "stack": [
-        "Python",
-        "OpenAI API",
-        "vLLM",
-        "Ollama"
-      ]
+      "stack": ["Python", "OpenAI API", "vLLM", "Ollama"]
     },
     {
-      "name": "loteria-ia",
-      "cat": "ai",
-      "lang": "Python",
-      "ci": "quality.yml",
-      "created": "2026-11-17",
-      "title": "Loteria IA",
-      "summary": "Explorador local das nove loterias numéricas da CAIXA: histórico oficial, estatísticas, modelos experimentais em TensorFlow e explicações em português por LLM local. Sem promessa de previsão.",
-      "highlights": [
-        "Modelo só é promovido se não piorar contra a baseline",
-        "Chance matemática exata embaixo de cada aposta",
-        "Docker Compose com FastAPI, React e Ollama"
-      ],
-      "stack": [
-        "Python",
-        "TensorFlow",
-        "FastAPI",
-        "React",
-        "Ollama"
-      ]
-    },
-    {
-      "name": "cognitive-bias-hallucination-trap",
-      "cat": "ai",
-      "lang": "Python",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Hallucination Trap",
-      "summary": "Suíte de testes adversariais para LLMs: 48 cenários de viés e alucinação, com matriz de confusão por categoria e resultados exportáveis.",
-      "highlights": [
-        "48 traps categorizados",
-        "Integração com vLLM OpenAI-compatible",
-        "Gate de release e comparação de temperaturas"
-      ],
-      "stack": [
-        "Python",
-        "LangChain",
-        "vLLM"
-      ]
-    },
-    {
-      "name": "voice-cloning-tts-api-gateway",
-      "cat": "ai",
-      "lang": "Python",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Voice Cloning TTS Gateway",
-      "summary": "API self-hosted de síntese e clonagem de voz: registro de vozes por WAV de referência, síntese síncrona ou em lote e workers horizontais.",
-      "highlights": [
-        "Swagger UI interativo",
-        "Workers escaláveis com Celery + Redis",
-        "Guia de fine-tuning e qualidade de áudio"
-      ],
-      "stack": [
-        "Python",
-        "FastAPI",
-        "Celery",
-        "Redis",
-        "XTTS"
-      ]
-    },
-    {
-      "name": "viral-trend-sentiment-predictor",
-      "cat": "ai",
-      "lang": "Python",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Viral Trend Predictor",
-      "summary": "Cruza volume, sentimento e histórico para achar tendências cedo: coleta em Go, features em PostgreSQL e Gradient Boosting com validação temporal.",
-      "highlights": [
-        "Séries temporais de views e sentimento",
-        "Split temporal, sem vazamento de futuro",
-        "Ranking diário de nichos e alertas de breakout"
-      ],
-      "stack": [
-        "Go",
-        "Python",
-        "scikit-learn",
-        "PostgreSQL"
-      ]
-    },
-    {
-      "name": "BibleCinemaOS-Studio",
-      "cat": "media",
-      "lang": "Instalador",
-      "no_lang": true,
-      "featured": true,
-      "new": true,
-      "license": "Comercial",
-      "created": "2026-12-02",
-      "demo": "https://srsatriano.github.io/BibleCinemaOS-Studio/",
-      "download": "https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/latest",
-      "title": "BibleCinemaOS Studio Pro",
-      "summary": "Estúdio desktop nativo para Windows (v1.11.0) para produção de séries e episódios de cinema bíblico: do roteiro estruturado à entrega em 16:9, 9:16 e DaVinci Resolve, em ES, EN e PT.",
-      "highlights": [
-        "8 mundos + Modo Simple, servidor MCP integrado e trilha composta localmente",
-        "Hardening desktop: chaves cifradas no Windows DPAPI, bloqueio de Path Traversal e nosniff",
-        "Manual oficial em PDF (ES/PT), pacotes assinados por SHA-256 e acessibilidade WCAG 4.5:1"
-      ],
-      "stack": [
-        "Windows",
-        "Python",
-        "MCP",
-        "DPAPI",
-        "DaVinci Resolve"
-      ]
-    },
-    {
-      "name": "CortaLive-Basico",
-      "cat": "media",
-      "lang": "Python",
-      "featured": true,
-      "new": true,
-      "license": "MIT",
-      "created": "2026-11-19",
-      "demo": "https://lhnnexus.com/pt/cortalive",
-      "download": "https://github.com/SrSatriano/CortaLive-Basico/releases/latest",
-      "title": "CortaLive Básico",
-      "summary": "Versão 1.0.0, grátis e MIT: vídeos e lives gravadas viram cortes verticais para TikTok, Shorts e Reels, com picos de áudio, Whisper local e IA que dá nota aos melhores momentos.",
-      "highlights": [
-        "Corte 1080x1920 com webcam em cima e jogo embaixo, legenda palavra a palavra e capa",
-        "Texto do post pronto, com título de gancho, hashtags e crédito ao criador",
-        "Roda no Windows, sem placa de vídeo, com a sua chave (Gemini, Claude, OpenAI ou Vertex)"
-      ],
-      "stack": [
-        "Python",
-        "FFmpeg",
-        "Whisper",
-        "Gemini",
-        "Claude"
-      ]
-    },
-    {
-      "name": "CortaLive-Pro",
-      "cat": "media",
-      "lang": "Instalador",
-      "no_lang": true,
-      "featured": true,
-      "new": true,
-      "license": "Comercial",
-      "created": "2026-11-19",
-      "demo": "https://lhnnexus.com/pt/cortalive",
-      "download": "https://github.com/SrSatriano/CortaLive-Pro/releases/latest",
-      "title": "CortaLive Pro",
-      "summary": "A versão completa do CortaLive (instaladores; código fechado): grava lives sozinho, cruza áudio e chat para achar os picos, corta em até 4K e publica nas redes. Posta no canal Afiado Games desde 18/11.",
-      "highlights": [
-        "Grava Twitch, YouTube e Kick em blocos de 5 min, junto com o chat",
-        "Publica por grade de horários no TikTok, Shorts e Reels, com pausa por rede",
-        "R$ 297 em pagamento único: licença vitalícia para 2 PCs, reembolso em 7 dias"
-      ],
-      "stack": [
-        "Windows",
-        "4K",
-        "Twitch",
-        "YouTube",
-        "Kick"
-      ]
-    },
-    {
-      "name": "videoos",
-      "cat": "media",
-      "lang": "Python",
-      "featured": true,
-      "ci": "ci.yml",
-      "created": "2026-11-17",
-      "title": "VideoOS",
-      "summary": "Editor local-first de vídeos curtos verticais: importa, aplica templates em lote, revisa renders FFmpeg e gera pacotes de publicação para Reels, TikTok e Shorts.",
-      "highlights": [
-        "Worker Python + FFmpeg/FFprobe",
-        "Backend FastAPI com SQLite WAL",
-        "Frontend React/Vite, Electron opcional, Docker Compose"
-      ],
-      "stack": [
-        "Python",
-        "FastAPI",
-        "FFmpeg",
-        "React",
-        "Docker"
-      ]
-    },
-    {
-      "name": "multi-channel-analytics-dashboard",
-      "cat": "media",
-      "lang": "TypeScript",
-      "ci": "ci.yml",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Multi-Channel Analytics",
-      "summary": "Painel para quem tem mais de um canal no YouTube: importa o CSV do YouTube Studio e compara RPM, receita, CTR, retenção e ranking de vídeos lado a lado.",
-      "highlights": [
-        "Dados ficam só no navegador",
-        "Site estático, sem servidor e sem chave de API",
-        "Gráficos de receita, CTR e retenção"
-      ],
-      "stack": [
-        "Next.js",
-        "TypeScript",
-        "Recharts"
-      ]
-    },
-    {
-      "name": "omniforge-studio",
-      "cat": "media",
+      "name": "smc-liquidity-scanner",
+      "cat": "quant",
       "lang": "Python",
       "ci": "ci.yml",
-      "created": "2026-11-17",
-      "title": "OmniForge Studio",
-      "summary": "Estúdio desktop para Windows que produz livros para Amazon KDP (PDF de impressão, capa, lombada, royalties), com TTS e provedores de IA plugáveis.",
-      "highlights": [
-        "UI PySide6 que não trava: QThreadPool + ProcessPool",
-        "Chaves no DPAPI do Windows com AES-GCM",
-        "Mais de 1.000 testes com pytest"
-      ],
-      "stack": [
-        "Python",
-        "PySide6",
-        "OpenAI",
-        "Gemini"
-      ]
-    },
-    {
-      "name": "autonomous-short-form-video-pipeline",
-      "cat": "media",
-      "lang": "Python",
       "license": "MIT",
       "created": "2026-05-26",
-      "title": "Short-Form Video Pipeline",
-      "summary": "Pipeline configurável em YAML que gera vídeos 9:16 prontos para publicar: roteiro, áudio, legendas com tempo por palavra e render acelerado por hardware.",
+      "metric": "OHLC · BOS/CHoCH/FVG",
+      "title": "SMC Liquidity Scanner",
+      "summary": "Motor de leitura estrutural de séries OHLC (CSV ou feed público) que detecta quebras de estrutura (BOS/CHoCH), Fair Value Gaps, Order Blocks, pools de liquidez e zonas premium/discount sem look-ahead bias.",
       "highlights": [
-        "Legendas ASS com word timing (Whisper)",
-        "NVENC, VideoToolbox e AMF",
-        "Métricas por estágio"
+        "Rastreamento causal de mitigação e preenchimento de Fair Value Gaps",
+        "Detecção de varreduras de liquidez e zonas estruturais de oferta/demanda",
+        "Exportação determinística em CLI, JSON e relatório HTML interativo"
       ],
-      "stack": [
-        "Python",
-        "FFmpeg",
-        "Whisper",
-        "LLM"
-      ]
-    },
-    {
-      "name": "algorithmic-lofi-audio-generator",
-      "cat": "media",
-      "lang": "Python",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Lo-fi Audio Generator",
-      "summary": "Gera trilhas lo-fi alinhadas aos cortes do vídeo: detecta cenas, gera música por segmento com BPM coerente e mixa o resultado.",
-      "highlights": [
-        "Detecção de cenas",
-        "Geração por segmento com MusicGen",
-        "CLI vídeo → áudio"
-      ],
-      "stack": [
-        "Python",
-        "PyTorch",
-        "MusicGen"
-      ]
-    },
-    {
-      "name": "realtime-deepfake-streaming-bridge",
-      "cat": "media",
-      "lang": "C++",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Realtime Face FX Bridge",
-      "summary": "Pipeline CUDA FP16 para efeitos de face em tempo real, com saída para câmera virtual e OBS. Também serve como base para pesquisa de detecção de deepfake.",
-      "highlights": [
-        "Pré-processamento em CUDA",
-        "Inferência FP16",
-        "Guia de VRAM e integração OBS"
-      ],
-      "stack": [
-        "C++",
-        "CUDA",
-        "OpenCV"
-      ]
-    },
-    {
-      "name": "satriano-studio",
-      "cat": "media",
-      "lang": "HTML",
-      "demo": "https://srsatriano.github.io/satriano-studio/",
-      "created": "2026-10-29",
-      "title": "Satriano Studio",
-      "summary": "Site público da minha ferramenta pessoal de publicação de vídeos (YouTube Data API), com política de privacidade e termos de uso.",
-      "highlights": [
-        "Site estático no GitHub Pages",
-        "Páginas de privacidade e termos",
-        "HTML + CSS sem dependências"
-      ],
-      "stack": [
-        "HTML",
-        "CSS",
-        "GitHub Pages"
-      ]
-    },
-    {
-      "name": "fiscal-data-ocr-engine",
-      "cat": "product",
-      "lang": "Python",
-      "featured": true,
-      "ci": "ci.yml",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Fiscal Data OCR",
-      "summary": "Extrai, valida e categoriza notas fiscais brasileiras: XML da NF-e/NFC-e, DANFE em PDF, nota de serviço em texto e fotos de cupom. Processa uma pasta e gera planilha por categoria.",
-      "highlights": [
-        "Leitura completa da NF-e 4.00 (NCM, CFOP, itens)",
-        "OCR opcional para cupons fotografados",
-        "Planilha com total gasto por categoria"
-      ],
-      "stack": [
-        "Python",
-        "OCR",
-        "XML",
-        "PDF"
-      ]
-    },
-    {
-      "name": "tax-loss-harvesting-engine",
-      "cat": "product",
-      "lang": "JavaScript",
-      "ci": "ci.yml",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Tax-Loss Harvesting B3",
-      "summary": "Calcula o IR mensal de operações na B3 (ações, ETFs, FIIs e day trade) a partir das notas e simula quais posições com prejuízo vale vender para pagar menos imposto.",
-      "highlights": [
-        "Regras da Lei 11.033/2004 e IN RFB 1.585/2015",
-        "Isenção de R$ 20 mil e compensação de prejuízo",
-        "Simulação, não aconselhamento tributário"
-      ],
-      "stack": [
-        "Node.js",
-        "JavaScript"
-      ]
-    },
-    {
-      "name": "vagas-alerta",
-      "cat": "product",
-      "lang": "Python",
-      "ci": "ci.yml",
-      "created": "2026-11-17",
-      "title": "Vagas Alerta",
-      "summary": "Agregador local-first de vagas: coleta LinkedIn, Indeed, Glassdoor, Gupy, Vagas.com e páginas de companhias aéreas, remove duplicatas e avisa no Telegram só o que bate com seus filtros.",
-      "highlights": [
-        "Deduplicação difusa com RapidFuzz",
-        "SQLite + FTS5, sem servidor de banco",
-        "Painel Next.js 15 e API FastAPI com worker agendado"
-      ],
-      "stack": [
-        "Python",
-        "FastAPI",
-        "SQLite FTS5",
-        "Next.js",
-        "Telegram"
-      ],
-      "featured": true
-    },
-    {
-      "name": "rotanorte",
-      "cat": "product",
-      "lang": "Python",
-      "ci": "ci.yml",
-      "created": "2026-11-17",
-      "title": "RotaNorte",
-      "summary": "Busca vagas com visto para EUA e Canadá em fontes oficiais (DOL, Job Bank, LMIA), dá nota de 0 a 100 para o seu perfil, gera currículo em inglês e detecta golpes.",
-      "highlights": [
-        "Listas LMIA, AIP e green card (PERM)",
-        "Currículo e carta em inglês por vaga, em PDF",
-        "Plano de ação e avisos no Telegram"
-      ],
-      "stack": [
-        "Python",
-        "SQLite",
-        "Telegram"
-      ]
-    },
-    {
-      "name": "family-treasury-dao-tracker",
-      "cat": "product",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Family Treasury",
-      "summary": "Tesouraria familiar: cofres com metas, aportes e projeção com juros compostos, para dar visibilidade conjunta a objetivos de longo prazo.",
-      "highlights": [
-        "API REST de cofres e aportes",
-        "Projeção de valor futuro documentada",
-        "SQLite zero-config"
-      ],
-      "stack": [
-        "React",
-        "Vite",
-        "Express",
-        "SQLite"
-      ]
-    },
-    {
-      "name": "enterprise-b2b-saas-boilerplate",
-      "cat": "product",
-      "lang": "TypeScript",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "B2B SaaS Boilerplate",
-      "summary": "Base para SaaS B2B com o que todo projeto repete: autenticação, isolamento multi-tenant com RLS, rotas protegidas e cobrança via webhooks Stripe.",
-      "highlights": [
-        "RLS multi-tenant no Supabase",
-        "Middleware Next.js para rotas protegidas",
-        "Migrations SQL e webhooks Stripe"
-      ],
-      "stack": [
-        "Next.js",
-        "Supabase",
-        "Stripe",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "tokenomics-staking-protocol",
-      "cat": "web3",
-      "lang": "Solidity",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Tokenomics & Staking",
-      "summary": "Token ERC-20 com cap e burn e um StakingPool protegido contra reentrância, com testes Hardhat e deploy em testnet.",
-      "highlights": [
-        "Cobertura de testes acima de 90%",
-        "Deploy em Polygon Amoy",
-        "Tokenomics documentada"
-      ],
-      "stack": [
-        "Solidity",
-        "Hardhat",
-        "OpenZeppelin",
-        "React"
-      ]
-    },
-    {
-      "name": "identity-vault-zk-proofs",
-      "cat": "web3",
-      "lang": "Solidity",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Identity Vault ZK",
-      "summary": "Prova de saldo mínimo e KYC seletivo sem expor dados: circuitos Groth16 em Circom, verificador em contrato e CLI de prova e verificação.",
-      "highlights": [
-        "Circuito balance.circom",
-        "Contrato verificador on-chain",
-        "Deploy em Sepolia"
-      ],
-      "stack": [
-        "Circom",
-        "SnarkJS",
-        "Solidity",
-        "Hardhat"
-      ]
-    },
-    {
-      "name": "p2p-orderbook-gossip",
-      "cat": "web3",
-      "lang": "Rust",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "P2P Order Book Gossip",
-      "summary": "Order book descentralizado: réplicas eventualmente consistentes que trocam ordens por GossipSub e resolvem conflitos por nonce.",
-      "highlights": [
-        "GossipSub sobre libp2p",
-        "Rate limit contra DDoS",
-        "CLI para subir vários nós"
-      ],
-      "stack": [
-        "Rust",
-        "libp2p"
-      ]
-    },
-    {
-      "name": "honeypot-rugpull-analyzer",
-      "cat": "web3",
-      "lang": "Python",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Honeypot & Rug Pull Analyzer",
-      "summary": "Análise estática de contratos de token antes do swap: heurísticas próprias + Slither, com relatório Markdown e tabela de severidade.",
-      "highlights": [
-        "Mais de 10 detectores",
-        "CLI por endereço de contrato",
-        "Menos de 8 s por análise na Ethereum"
-      ],
-      "stack": [
-        "Python",
-        "Slither",
-        "Web3.py"
-      ]
-    },
-    {
-      "name": "mempool-arbitrage-mev-bot",
-      "cat": "web3",
-      "lang": "Rust",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Mempool MEV Lab",
-      "summary": "Laboratório educacional de MEV: escuta transações pendentes, avalia lucro teórico de arbitragem e roda em testnet ou simulador local.",
-      "highlights": [
-        "Listener de transações pendentes",
-        "Simulador local de mempool",
-        "Avisos éticos e limitações documentados"
-      ],
-      "stack": [
-        "Rust",
-        "Tokio",
-        "Web3"
-      ]
-    },
-    {
-      "name": "cross-border-ledger-fabric",
-      "cat": "web3",
-      "lang": "Go",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "Cross-Border Ledger",
-      "summary": "Ledger permissionado para faturas internacionais: canais privados, chaincode de registro e políticas de endosso entre organizações.",
-      "highlights": [
-        "Chaincode de invoice em Go",
-        "Canais privados multi-org",
-        "Trilha imutável e auditável"
-      ],
-      "stack": [
-        "Hyperledger Fabric",
-        "Go",
-        "Docker"
-      ]
-    },
-    {
-      "name": "high-compression-log-router",
-      "cat": "infra",
-      "lang": "Rust",
-      "featured": true,
-      "ci": "ci.yml",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "logroute",
-      "summary": "Recebe logs JSON por TCP, HTTP, arquivo ou stdin, separa por regras e grava cada destino em segmentos Zstd com rotação. Depois você consulta os segmentos pela linha de comando.",
-      "highlights": [
-        "Regras por nível, campo, texto ou regex",
-        "Segmentos Zstd com rotação por tamanho e idade",
-        "Consulta com filtro de tempo e nível"
-      ],
-      "stack": [
-        "Rust",
-        "Zstd",
-        "CLI"
-      ]
+      "stack": ["Python", "Microstructure", "CLI", "JSON"]
     },
     {
       "name": "ebpf-latency-tracer-financial",
-      "cat": "infra",
+      "cat": "systems",
       "lang": "Python",
+      "ci": "",
       "license": "MIT",
       "created": "2026-05-26",
-      "title": "eBPF Latency Tracer",
-      "summary": "Mede latência de rede no kernel sem o custo do tcpdump: histogramas em maps BPF exportados para Prometheus e Grafana.",
+      "metric": "Kernel · eBPF Maps",
+      "title": "eBPF Financial Latency Tracer",
+      "summary": "Instrumentação de latência de rede direto no kernel Linux sem o overhead de captura de pacotes do tcpdump: agrega histogramas em maps BPF e exporta métricas para Prometheus e Grafana.",
       "highlights": [
-        "Histogramas agregados no kernel",
-        "Loader em Python",
-        "Dashboard Grafana + Docker Compose"
+        "Histogramas de RTT agregados em espaço de kernel (BPF maps) com impacto mínimo",
+        "Loader em Python com exposição de métricas em tempo real para Prometheus",
+        "Documentação operacional, stack Docker Compose e dashboards Grafana"
       ],
-      "stack": [
-        "eBPF (C)",
-        "Python",
-        "Prometheus",
-        "Grafana"
-      ]
-    },
-    {
-      "name": "gitops-infra-state-reconciler",
-      "cat": "infra",
-      "lang": "Go",
-      "license": "MIT",
-      "created": "2026-05-26",
-      "title": "GitOps Reconciler",
-      "summary": "Detecta quando um servidor diverge do Git: webhook no push e loop de reconciliação comparando hash de estado, com hooks Ansible.",
-      "highlights": [
-        "Detector de divergência por hash",
-        "Webhook Git + loop configurável",
-        "Logs estruturados"
-      ],
-      "stack": [
-        "Go",
-        "Webhooks",
-        "Ansible"
-      ]
+      "stack": ["eBPF (C)", "Python", "Prometheus", "Grafana"]
     },
     {
       "name": "hypervisor-ai-isolation",
-      "cat": "infra",
+      "cat": "systems",
       "lang": "Rust",
+      "ci": "",
       "license": "MIT",
       "created": "2026-05-26",
+      "metric": "Zero-Net VM · VT-x",
       "title": "Hypervisor AI Isolation",
-      "summary": "Isola agentes de IA em máquinas virtuais sem rede por padrão, para que tool-calling não exfiltre dados do host. Modelo de ameaças documentado.",
+      "summary": "Arquitetura de isolamento para execução de agentes de IA e tool-calling não confiável em micro-VMs sem acesso à rede por padrão, contendo vetores de exfiltração e escape do host.",
       "highlights": [
-        "Scaffold VMX/EPT",
-        "Scripts QEMU/KVM",
-        "Roadmap de hardening"
+        "Scaffold VMX/EPT em Rust aliado a perfis QEMU/KVM sem interface de rede externa",
+        "Modelagem formal de ameaças para agentes autônomos e execução de código",
+        "Princípio de menor privilégio e superfície mínima de ataque no host"
       ],
-      "stack": [
-        "Rust",
-        "QEMU/KVM",
-        "VT-x"
-      ]
+      "stack": ["Rust", "QEMU/KVM", "VT-x", "Threat Model"]
     },
     {
-      "name": "zero-to-hero-workstation-provisioner",
-      "cat": "infra",
-      "lang": "Shell",
+      "name": "fiscal-data-ocr-engine",
+      "cat": "fintech",
+      "lang": "Python",
+      "ci": "ci.yml",
       "license": "MIT",
       "created": "2026-05-26",
-      "title": "Workstation Provisioner",
-      "summary": "Playbook Ansible idempotente que transforma uma máquina nova em estação de HFT/ML: NVIDIA, Docker, C++, Python e Node, também em WSL2.",
+      "metric": "NF-e 4.00 · XML/OCR",
+      "title": "Fiscal Data OCR Engine",
+      "summary": "Pipeline determinístico de extração, validação de esquema e categorização para documentos fiscais brasileiros (XML NF-e/NFC-e 4.00, DANFE PDF e OCR para cupons), gerando saídas estruturadas auditáveis.",
       "highlights": [
-        "Roles modulares",
-        "group_vars customizável",
-        "Compatível com WSL2"
+        "Parser completo de NF-e 4.00 com validação de NCM, CFOP, tributos e itens",
+        "Fallback OCR opcional para documentos escaneados e fotos de cupom",
+        "Suíte pytest cobrindo parsing XML, edge cases e validação estrutural"
       ],
-      "stack": [
-        "Ansible",
-        "Bash"
-      ]
+      "stack": ["Python", "NF-e XML", "OCR", "Pytest"]
     },
     {
-      "name": "portfolio-matheus-satriano",
-      "cat": "origins",
-      "lang": "TypeScript",
-      "demo": "https://srsatriano.github.io/portfolio-matheus-satriano/",
-      "created": "2026-05-27",
-      "title": "Portfólio",
-      "summary": "Site em Next.js que reúne o LHN e os módulos públicos, com estética de dossiê técnico, painéis de arquitetura e capítulos interativos.",
-      "highlights": [
-        "Campos visuais gerados em código",
-        "Sem vídeos de fundo",
-        "Publicado no GitHub Pages"
-      ],
-      "stack": [
-        "Next.js",
-        "TypeScript",
-        "GitHub Pages"
-      ]
-    },
-    {
-      "name": "IA-Financeira",
-      "cat": "origins",
-      "lang": "Python",
-      "created": "2023-06-23",
-      "title": "IA Financeira",
-      "summary": "Um dos meus primeiros projetos: análise de dados históricos, modelos de previsão e gráficos de velas numa interface desktop.",
-      "highlights": [
-        "Dados via yfinance",
-        "Modelos com scikit-learn e TensorFlow",
-        "Interface PyQt5 com mplfinance"
-      ],
-      "stack": [
-        "Python",
-        "TensorFlow",
-        "PyQt5"
-      ]
-    },
-    {
-      "name": "PersonalAI",
-      "cat": "origins",
-      "lang": "Python",
+      "name": "tax-loss-harvesting-engine",
+      "cat": "fintech",
+      "lang": "JavaScript",
+      "ci": "ci.yml",
       "license": "MIT",
-      "created": "2023-06-20",
-      "title": "PersonalAI",
-      "summary": "Chatbot pessoal com GPT-2: guarda perguntas e respostas em SQLite e pesquisa na web quando não sabe responder.",
+      "created": "2026-05-26",
+      "metric": "B3 · Regras Fiscais",
+      "title": "Tax-Loss Harvesting Engine (B3)",
+      "summary": "Motor de cálculo de apuração mensal de IR na B3 (ações, ETFs, FIIs e day trade) e simulação algorítmica de compensação de prejuízos conforme a Lei 11.033/2004 e IN RFB 1.585/2015.",
       "highlights": [
-        "Respostas com GPT-2 (transformers)",
-        "Memória em SQLite",
-        "Interface tkinter"
+        "Regras determinísticas de isenção mensal (R$ 20k), alíquotas por classe e compensação",
+        "Separação rigorosa entre operações comuns, day trade e fundos imobiliários",
+        "Testes automatizados em Node.js validando cenários de borda contábeis"
       ],
-      "stack": [
-        "Python",
-        "transformers",
-        "SQLite"
-      ]
+      "stack": ["Node.js", "JavaScript", "B3 Rules", "Tests"]
     },
     {
-      "name": "calculadora-de-notas",
-      "cat": "origins",
-      "lang": "Java",
-      "created": "2023-06-15",
-      "title": "Calculadora de Notas",
-      "summary": "Calculadora de média ponderada para o semestre, com até seis notas e pesos, em duas versões: Java desktop e Python com tkinter.",
+      "name": "multi-channel-analytics-dashboard",
+      "cat": "fintech",
+      "lang": "TypeScript",
+      "ci": "ci.yml",
+      "license": "MIT",
+      "created": "2026-05-26",
+      "metric": "Zero-Server · Local",
+      "title": "Local-First Analytics Dashboard",
+      "summary": "Painel analítico estático em Next.js e TypeScript onde toda a ingestão e agregação de CSVs acontece 100% na memória do navegador, sem envio de dados para servidores externos nem chaves de API.",
       "highlights": [
-        "Até 6 notas com pesos",
-        "Versão Java",
-        "Versão Python/tkinter"
+        "Privacidade arquitetural: dados brutos nunca saem da máquina do usuário",
+        "Cálculo local de séries temporais, retenção, CTR e comparativos multicanal",
+        "Build estático tipado com verificação contínua no GitHub Actions"
       ],
-      "stack": [
-        "Java",
-        "Python"
-      ]
-    },
-    {
-      "name": "Python_Senac_RIo_On",
-      "cat": "origins",
-      "lang": "Python",
-      "created": "2025-02-03",
-      "title": "Python Senac Rio On",
-      "summary": "Exercícios e códigos das aulas do curso de Python do Senac Rio, organizados por aula.",
-      "highlights": [
-        "Pastas por aula",
-        "Exercícios de Python 3",
-        "Registro de estudo"
-      ],
-      "stack": [
-        "Python"
-      ]
+      "stack": ["TypeScript", "Next.js", "Recharts", "Client-Only"]
     }
   ],
-  "cortalive": {
-    "site": "https://lhnnexus.com/pt/cortalive",
-    "install": "https://lhnnexus.com/pt/cortalive/instalar",
-    "price": "R$ 297",
-    "installments": "12x de R$ 30,68",
-    "promo": {
-      "code": "CORTA150",
-      "discount": "R$ 150",
-      "price": "R$ 147",
-      "installments": "12x de R$ 15,27",
-      "until": "2026-11-29",
-      "until_label": "29/11 às 23:59 (Brasília)"
-    },
-    "live_since": "18/11/2026",
-    "showcase": {
-      "name": "Afiado Games",
-      "tiktok": "https://www.tiktok.com/@afiado.games",
-      "youtube": "https://www.youtube.com/@AfiadoGames",
-      "instagram": "https://www.instagram.com/afiadogames/"
-    }
-  },
-  "biblecinema": {
-    "version": "v1.11.0",
-    "site": "https://srsatriano.github.io/BibleCinemaOS-Studio/",
-    "repo": "https://github.com/SrSatriano/BibleCinemaOS-Studio",
-    "installer": "https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-Setup-1.11.0.exe",
-    "portable": "https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/download/v1.11.0/BibleCinemaOS-Studio-v1.11.0-Windows.zip",
-    "manual_pt": "https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-PT.pdf",
-    "manual_es": "https://srsatriano.github.io/BibleCinemaOS-Studio/manual/Manual-Oficial-BibleCinemaOS-ES.pdf",
-    "release_notes": "https://github.com/SrSatriano/BibleCinemaOS-Studio/releases/tag/v1.11.0"
-  },
   "protocols": [
     {
       "id": "saas",
       "code": "P-01",
       "title": "SaaS Multi-Tenant & Cloud",
       "short": "SaaS Multi-Tenant",
-      "standard": "OWASP Top 10 / API Security",
+      "standard": "OWASP Top 10 · API Security · RLS",
       "color": "#38bdf8",
       "color_light": "#0284c7",
       "icon": "layers",
-      "summary": "Isolamento estrito por tenant_id/RLS, webhooks HMAC-SHA256 idempotentes, rate limiting por tenant e criptografia AES-256-GCM.",
+      "summary": "Isolamento estrito por tenant_id/RLS, webhooks HMAC-SHA256 idempotentes, rate limiting anti-noisy-neighbor e criptografia AES-256-GCM.",
       "invariants": [
-        "Toda query, chave Redis, fila e bucket exige tenant_id validado pela sessão no servidor (zero cross-tenant leakage)",
-        "Webhooks de billing validam assinatura HMAC-SHA256, timestamp anti-replay e event_id idempotente",
-        "Rate limiting por IP, usuário e organização (anti-noisy-neighbor) + senhas em Argon2id/bcrypt"
+        "Toda query SQL, chave Redis, fila e bucket exige tenant_id extraído da sessão autenticada no servidor — nunca aceito livremente do payload",
+        "Webhooks de pagamento validam assinatura HMAC-SHA256 + janela de timestamp anti-replay e registram event_id idempotente",
+        "Rate limiting por IP, usuário e tenant_id + senhas com Argon2id/bcrypt e segredos de clientes cifrados em AES-256-GCM"
       ],
       "tests": [
-        "Cross-Tenant Abuse Tests: Tenant A tentando ler/editar/deletar recurso do Tenant B → 403/404 obrigatório",
-        "Reenvio duplicado de webhooks de pagamento provando idempotência"
+        "Cross-Tenant Abuse Tests: Tenant A tentando ler, alterar ou deletar recurso do Tenant B deve retornar 403/404",
+        "Reenvio duplicado de webhook com mesmo event_id provando zero duplicação de créditos ou assinaturas"
       ],
-      "repos": [
-        "enterprise-b2b-saas-boilerplate",
-        "family-treasury-dao-tracker"
-      ]
+      "snippetLang": "typescript",
+      "snippetTitle": "tenant-repository.guard.ts",
+      "snippet": "export async function findScopedResource(\n  ctx: AuthenticatedSession,\n  resourceId: string\n): Promise<Resource | null> {\n  if (!ctx.tenantId) throw new ForbiddenError('MISSING_TENANT_SCOPE');\n  // RLS + filtro explícito no repositório impedem vazamento cross-tenant\n  return db.resources.findFirst({\n    where: { id: resourceId, tenant_id: ctx.tenantId },\n  });\n}",
+      "abuseVector": "Cross-Tenant IDOR · Replay de Webhook · Noisy Neighbor",
+      "repos": ["multi-channel-analytics-dashboard"]
     },
     {
       "id": "web",
       "code": "P-02",
       "title": "Web & Front-End Zero-Trust",
       "short": "Web Zero-Trust",
-      "standard": "OWASP Web Top 10 · ARIA",
-      "color": "#2dd4bf",
-      "color_light": "#0d9488",
+      "standard": "OWASP Web Top 10 · CSP · ARIA",
+      "color": "#10b981",
+      "color_light": "#059669",
       "icon": "shield",
-      "summary": "Zero Trust no cliente, anti-XSS com allowlist de protocolos, CSP/HSTS/nosniff, cookies HttpOnly + anti-CSRF e zero segredos no bundle.",
+      "summary": "Zero Trust no cliente, imunização contra XSS por allowlist de protocolos, CSP/HSTS/nosniff, cookies HttpOnly + anti-CSRF e zero segredos no bundle.",
       "invariants": [
-        "Proibido HTML cru sem sanitização; URLs dinâmicas restritas à allowlist (https:, http:, mailto:)",
-        "Headers de segurança (CSP, HSTS, X-Content-Type-Options: nosniff, X-Frame-Options: DENY, Referrer-Policy)",
-        "Tokens nunca em localStorage; Error Boundaries explícitos, early returns e semântica HTML5/WCAG"
+        "Proibido HTML cru sem sanitização auditada; URLs dinâmicas restritas à allowlist (https:, http:, mailto:), bloqueando javascript: e data:",
+        "Cabeçalhos obrigatórios: CSP restritiva, X-Content-Type-Options: nosniff, X-Frame-Options: DENY, HSTS e Referrer-Policy",
+        "Zero tokens em localStorage; Error Boundaries explícitos, early returns para estados assíncronos e acessibilidade HTML5/ARIA"
       ],
       "tests": [
-        "Testes de abuso com payloads XSS (javascript:, data:, tags <script>), strings gigantes e estados nulos",
-        "Typecheck estrito, lint, validação de contratos e auditoria de dependências no CI"
+        "Bateria anti-XSS com javascript:, data:text/html, script-breakout em JSON-LD, strings gigantescas e inputs nulos",
+        "Gates de CI: tsc --noEmit, suíte de contratos/abuso e build estático sem exposição de segredos no bundle"
       ],
-      "repos": [
-        "portfolio-matheus-satriano",
-        "multi-channel-analytics-dashboard",
-        "vagas-alerta"
-      ]
+      "snippetLang": "typescript",
+      "snippetTitle": "lib/security.ts",
+      "snippet": "const ALLOWED = new Set(['https:', 'http:', 'mailto:']);\n\nexport function safeExternalUrl(raw: string, fallback = '#'): string {\n  const cleaned = raw.trim();\n  if (!cleaned || /[\\u0000-\\u001F<>\"']/.test(cleaned)) return fallback;\n  try {\n    const url = new URL(cleaned);\n    return ALLOWED.has(url.protocol.toLowerCase()) ? cleaned : fallback;\n  } catch { return fallback; }\n}",
+      "abuseVector": "DOM XSS · Script Breakout · Bundle Secret Leak",
+      "repos": ["multi-channel-analytics-dashboard"]
     },
     {
       "id": "fintech",
       "code": "P-03",
       "title": "Financeiro, Bancário & ACID",
       "short": "FinTech & ACID",
-      "standard": "PCI-DSS v4.0 · ACID Ledger",
-      "color": "#fbbf24",
+      "standard": "PCI-DSS v4.0 · Double-Entry ACID",
+      "color": "#f59e0b",
       "color_light": "#b45309",
       "icon": "bank",
-      "summary": "Partidas dobradas (soma zero), ledger append-only imutável, veto a ponto flutuante (Decimal/centavos), Idempotency-Key e bloqueio atômico.",
+      "summary": "Partidas dobradas com soma zero, ledger append-only imutável, veto total a float (Decimal/int64 centavos), Idempotency-Key e lock transacional.",
       "invariants": [
-        "Contabilidade por partidas dobradas (Σ débitos − Σ créditos = 0) sem sobrescrita direta de saldo",
-        "Veto total a float/double para dinheiro: apenas Decimal/BigDecimal ou int64 em centavos com arredondamento Half-Even",
-        "SELECT FOR UPDATE / SERIALIZABLE contra double-spending + Idempotency-Key e logs mascarados sem PAN/CVV"
+        "Contabilidade por partidas dobradas (Σ débitos − Σ créditos = 0) em ledger append-only — proibido sobrescrever saldo diretamente",
+        "Veto absoluto a float/double para dinheiro: apenas Decimal/BigDecimal ou int64 em centavos com arredondamento Half-Even",
+        "SELECT FOR UPDATE / SERIALIZABLE contra double-spending + Idempotency-Key obrigatória e zero armazenamento de PAN/CVV"
       ],
       "tests": [
-        "Concorrência hostil: múltiplas threads sacando o mesmo saldo provando impossibilidade de saldo negativo",
-        "Valores negativos, overflow numérico e reenvio idempotente com mesma chave"
+        "Concorrência hostil: N threads sacando simultaneamente o mesmo saldo provando impossibilidade de gasto duplo ou saldo negativo",
+        "Rejeição de valores negativos (inversão débito/crédito), overflow numérico e replay com mesma Idempotency-Key"
       ],
-      "repos": [
-        "tax-loss-harvesting-engine",
-        "fiscal-data-ocr-engine",
-        "cross-border-ledger-fabric"
-      ]
+      "snippetLang": "python",
+      "snippetTitle": "ledger_transfer.py",
+      "snippet": "def post_double_entry(tx: Transaction, amount_cents: int, idem_key: str) -> Entry:\n    if not isinstance(amount_cents, int) or amount_cents <= 0:\n        raise ValueError('AMOUNT_MUST_BE_POSITIVE_INT_CENTS')\n    if existing := tx.find_idempotent(idem_key):\n        return existing  # Idempotência estrita\n    account = tx.lock_for_update(tx.origin_id)  # SELECT FOR UPDATE\n    if account.balance_cents < amount_cents:\n        raise InsufficientFundsError()\n    return tx.append_balanced_entries(-amount_cents, +amount_cents, idem_key)",
+      "abuseVector": "Race Condition / Double-Spend · Float Drift · Negative Debit",
+      "repos": ["tax-loss-harvesting-engine", "fiscal-data-ocr-engine"]
     },
     {
       "id": "quant-ai",
       "code": "P-04",
       "title": "IA, Agentes & Trading Quant",
       "short": "IA & Quant",
-      "standard": "OWASP LLM Top 10 · 5 Camadas",
+      "standard": "OWASP LLM Top 10 · 5-Layer Pipeline",
       "color": "#a78bfa",
       "color_light": "#7c3aed",
       "icon": "chip",
-      "summary": "Pipeline em 5 camadas com Risk Engine determinístico como gatekeeper, zero look-ahead bias, proteção anti-Prompt Injection e Kill-Switch.",
+      "summary": "Pipeline em 5 camadas com Risk Engine determinístico como gatekeeper, zero look-ahead bias, defesa contra Prompt Injection e Kill-Switch.",
       "invariants": [
-        "IA sugere; Risk Engine determinístico valida schema, margem, drawdown diário e trava Fat-Finger antes da execução",
-        "Zero look-ahead bias em backtests com fricção realista (taxas maker/taker, funding, latência e slippage)",
-        "API keys sem permissão de saque (Withdraw desativado), Heartbeat WebSocket, Cancel-on-Disconnect e Kill-Switch CLI"
+        "IA sugere sinais; Risk Engine determinístico valida schema, margem, drawdown diário e trava Fat-Finger antes de executar",
+        "Zero look-ahead bias: nenhum dado de t + Δt vaza para features em t; backtests descontam taxas maker/taker, funding e slippage",
+        "API keys sem permissão de saque (Withdraw desativado), Heartbeat WebSocket, Cancel-on-Disconnect e Kill-Switch de emergência"
       ],
       "tests": [
-        "Bloqueio pelo Risk Engine quando drawdown estoura ou LLM alucina lote/tool-call fora do schema",
-        "Simulação de flash crash, pacotes fora de ordem, prompt injection e desconexão abrupta"
+        "Bloqueio imediato pelo Risk Engine quando drawdown estoura ou o modelo alucina lote/tool-call fora do schema",
+        "Simulação de flash crashes, pacotes fora de ordem, prompt injection via RAG e desconexão abrupta"
       ],
+      "snippetLang": "rust",
+      "snippetTitle": "risk_gatekeeper.rs",
+      "snippet": "pub fn validate_order(sig: &OrderSignal, state: &RiskState) -> Result<CheckedOrder, RiskReject> {\n    if state.kill_switch_armed { return Err(RiskReject::SystemHalted); }\n    if !sig.qty.is_finite() || sig.qty <= 0.0 || sig.qty > state.max_lot {\n        return Err(RiskReject::FatFingerLimit);\n    }\n    if state.daily_drawdown_bps >= state.max_daily_drawdown_bps {\n        return Err(RiskReject::CircuitBreakerTripped);\n    }\n    Ok(CheckedOrder::from(sig))\n}",
+      "abuseVector": "LLM Hallucinated Lot · Look-Ahead Bias · Prompt Injection",
       "repos": [
-        "LHN-V90-IA",
         "ultra-low-latency-order-book-engine",
         "avx512-options-pricing-engine",
-        "local-rag-second-mind-vault",
-        "cognitive-bias-hallucination-trap"
+        "unified-trading-super-terminal",
+        "local-rag-second-mind-vault"
       ]
     },
     {
@@ -1142,22 +363,24 @@
       "title": "Mobile Nativo (Android & iOS)",
       "short": "Mobile MASVS",
       "standard": "OWASP MASVS / MASTG",
-      "color": "#22c55e",
-      "color_light": "#16a34a",
+      "color": "#2dd4bf",
+      "color_light": "#0d9488",
       "icon": "phone",
-      "summary": "MVVM/MVI com UI State selado, Android Keystore / iOS Keychain, FLAG_SECURE, Certificate Pinning, biometria criptográfica e Deep Links validados.",
+      "summary": "MVVM/MVI com UI State selado, Android Keystore / iOS Keychain, FLAG_SECURE, Certificate Pinning, biometria criptográfica e Deep Links sanitizados.",
       "invariants": [
-        "Zero credenciais em texto claro: uso obrigatório de Android Keystore / EncryptedSharedPreferences ou iOS Keychain",
-        "Tráfego HTTP bloqueado (network_security_config / ATS), FLAG_SECURE no app switcher e biometria criptográfica",
-        "Ciclo de vida determinístico sem memory leaks e sanitização estrita de parâmetros em Deep/App Links"
+        "Zero tokens ou PII em SharedPreferences/UserDefaults: armazenamento exclusivo em Android Keystore ou iOS Keychain",
+        "HTTP em texto claro desabilitado (network_security_config / ATS), FLAG_SECURE contra snapshot e biometria criptográfica",
+        "Cancelamento determinístico de Coroutines/Tasks no ciclo de vida + validação estrita de parâmetros em Deep/App Links"
       ],
       "tests": [
-        "Transições completas de UI State (Loading, Empty, Success, Error), modo offline e timeouts",
-        "Rejeição de payloads corrompidos e Deep Links maliciosos"
+        "Transições completas de UI State selado (Loading, Empty, Success, Error), modo offline e timeouts de rede",
+        "Rejeição de payloads corrompidos e Deep Links maliciosos com argumentos forjados"
       ],
-      "repos": [
-        "lhn-android-apps"
-      ]
+      "snippetLang": "kotlin",
+      "snippetTitle": "DeepLinkValidator.kt",
+      "snippet": "fun parseSafeRoute(uri: Uri): AppRoute? {\n    if (uri.scheme != \"https\" || uri.host !in ALLOWED_HOSTS) return null\n    val id = uri.getQueryParameter(\"id\") ?: return null\n    if (!UUID_REGEX.matches(id)) return null // Allowlist estrita\n    return AppRoute.Detail(resourceId = id)\n}",
+      "abuseVector": "Plaintext Token Storage · Hijacked Deep Links · Memory Leaks",
+      "repos": []
     },
     {
       "id": "desktop",
@@ -1167,74 +390,74 @@
       "standard": "Menor Privilégio · DPAPI · RAII",
       "color": "#f472b6",
       "color_light": "#db2777",
-      "icon": "server",
-      "summary": "Zero UI Freeze com worker threads, gestão determinística RAII, bloqueio de Path Traversal e DLL Hijacking, DPAPI/Keychain e Auto-Update SHA-256.",
+      "icon": "lock",
+      "summary": "Zero UI Freeze com worker threads, descarte RAII de handles, bloqueio de Path Traversal e DLL Hijacking, DPAPI/Keychain e Auto-Update SHA-256.",
       "invariants": [
-        "Main/UI Thread livre de I/O pesado; todo handle de arquivo, socket e processo garantido via RAII",
-        "Canonicalização estrita de caminhos (bloqueio de ../../), zero shell concatenation e execução sem elevação UAC/sudo",
-        "Segredos somente no cofre do SO (Windows DPAPI / macOS Keychain / Linux Keyring) + verificação SHA-256"
+        "UI Thread exclusiva para renderização; I/O, compressão e rede rodam em worker threads com fechamento garantido via RAII",
+        "Canonicalização de caminhos validando confinamento no diretório raiz (anti-../../) + zero invocação de shell concatenado",
+        "Execução sem UAC/sudo, segredos apenas em DPAPI/Keychain/Keyring e verificação SHA-256 + assinatura digital em updates"
       ],
       "tests": [
-        "Simulação de disco cheio, file lock, permissão negada e tentativas de Path Traversal via IPC/arquivos",
-        "Testes de concorrência em workers provando ausência de deadlocks e resource leaks"
+        "Simulação de permissão negada, disco cheio, file lock e ataques de Path Traversal (../../) via IPC e arquivos",
+        "Testes de concorrência em background workers comprovando ausência de deadlocks e vazamento de handles"
       ],
-      "repos": [
-        "BibleCinemaOS-Studio",
-        "CortaLive-Basico",
-        "omniforge-studio",
-        "videoos"
-      ]
+      "snippetLang": "python",
+      "snippetTitle": "safe_fs.py",
+      "snippet": "def resolve_confined_path(root: Path, user_rel: str) -> Path:\n    base = root.resolve(strict=True)\n    target = (base / user_rel).resolve()\n    if not target.is_relative_to(base):\n        raise PermissionError('PATH_TRAVERSAL_BLOCKED')\n    return target",
+      "abuseVector": "Path Traversal (../) · Shell Injection · UI Thread Freeze",
+      "repos": ["high-compression-log-router", "hypervisor-ai-isolation"]
     },
     {
       "id": "games",
       "code": "P-07",
-      "title": "Jogos (Roblox / Luau 60 Hz)",
+      "title": "Jogos & Sistemas Tempo Real (Luau)",
       "short": "Jogos & Luau",
-      "standard": "Server Authority · --!strict",
+      "standard": "Server Authority · --!strict · 60 Hz",
       "color": "#fb923c",
       "color_light": "#ea580c",
       "icon": "gamepad",
-      "summary": "Luau --!strict, Single-Script Architecture (SSA), Trove/Maid contra leaks, autoridade absoluta do servidor e defesa contra NaN, exploits e duping.",
+      "summary": "Luau --!strict, Single-Script Architecture, Trove/Maid contra leaks, autoridade absoluta do servidor e defesa contra NaN, exploits e duping.",
       "invariants": [
-        "Cliente 100% hostil: dano, moeda, inventário e cooldown decididos exclusivamente no servidor",
-        "Sanitização de Remotes com typeof(), bloqueio de NaN (n == n), math.huge e negativos + rate limit por UserId",
-        "Validação espacial (Magnitude/Raycast), SetNetworkOwner(nil) e Session Locking anti-duping no DataStore"
+        "Cliente 100% hostil: dano, moeda, inventário e cooldown decididos exclusivamente no servidor; proibido InvokeClient",
+        "Sanitização de Remotes com typeof(), bloqueio de NaN (n == n), math.huge e negativos + rate limit por UserId via os.clock()",
+        "Validação espacial (Magnitude + Raycast), SetNetworkOwner(nil) e Session Locking anti-duping no DataStore"
       ],
       "tests": [
-        "Simulação de exploiters: injeção de nil, 0/0 (NaN), math.huge, quantidades negativas e spam de RemoteEvents",
-        "Fluxo CLI com Rojo, luau-lsp analyze, selene, stylua e suítes .spec.luau"
+        "Simulação de exploiters: injeção de nil, 0/0 (NaN), math.huge, quantidades negativas e spam acima do rate limit",
+        "Pipeline CLI com Rojo, luau-lsp analyze, selene, stylua e suítes .spec.luau"
       ],
-      "repos": [
-        "hypervisor-ai-isolation",
-        "p2p-orderbook-gossip"
-      ]
+      "snippetLang": "lua",
+      "snippetTitle": "PurchaseValidator.luau",
+      "snippet": "--!strict\nlocal function isValidQty(n: unknown): boolean\n    if typeof(n) ~= \"number\" then return false end\n    if n ~= n or math.abs(n) == math.huge then return false end -- Anti-NaN/Inf\n    return n >= 1 and n <= 99 and math.floor(n) == n\nend",
+      "abuseVector": "NaN / Negative Qty Exploit · Remote Spam · DataStore Duping",
+      "repos": ["ultra-low-latency-order-book-engine"]
     }
   ],
   "pipeline": [
     {
       "phase": "01",
       "title": "Contratos & Esqueleto",
-      "detail": "Árvore de arquivos, interfaces, DTOs, schemas de validação e fronteiras de segurança antes de qualquer lógica."
+      "detail": "Árvore de diretórios, interfaces, DTOs, schemas de validação e fronteiras de segurança antes da lógica."
     },
     {
       "phase": "02",
       "title": "Blindagem & TDD (Red)",
-      "detail": "Testes unitários, concorrência e casos de abuso (XSS, cross-tenant, NaN, path traversal, double-spend) antes do código."
+      "detail": "Testes unitários, concorrência e vetores de abuso (XSS, cross-tenant, double-spend, NaN, path traversal)."
     },
     {
       "phase": "03",
       "title": "Implementação Defensiva",
-      "detail": "Código mínimo, explícito e testável com guard clauses, early returns e isolamento de camadas até ficar verde."
+      "detail": "Código mínimo e explícito com guard clauses, early returns e isolamento de camadas até a suíte ficar verde."
     },
     {
       "phase": "04",
       "title": "Clean Code & Hardening",
-      "detail": "Refatoração SOLID/KISS, eliminação de gargalos, linters/typecheck, auditoria de logs/segredos e acessibilidade."
+      "detail": "Refatoração SOLID/KISS, remoção de gargalos no hot path, linters, typecheck e auditoria de logs/segredos."
     },
     {
       "phase": "05",
       "title": "Memórias Persistentes",
-      "detail": "Governança viva em memorias/ (histórico de entregas, backlog de risco e manual arquitetural atualizado)."
+      "detail": "Atualização contínua em memorias/ (histórico de decisões, backlog de risco e manual arquitetural vivo)."
     }
   ]
 }

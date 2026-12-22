@@ -1,10 +1,9 @@
-"""Suíte TDD e testes de abuso de segurança para scripts/build_profile.py."""
+"""Suíte TDD, segurança XSS e guardas de privacidade/anti-comercial para scripts/build_profile.py."""
 from __future__ import annotations
 
 import copy
 import sys
 import xml.etree.ElementTree as ET
-from datetime import date
 from pathlib import Path
 
 import pytest
@@ -14,14 +13,36 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_profile as bp  # noqa: E402
 
+PRIVATE_PERSONAL_REPOS = {
+    "vagas-alerta",
+    "rotanorte",
+    "loteria-ia",
+    "omniforge-studio",
+    "videoos",
+    "satriano-studio",
+}
 
-# --------------------------------------------------------------------------- Segurança & Allowlist
+FORBIDDEN_SALES_TERMS = [
+    "buymeacoffee",
+    "buy me a coffee",
+    "r$ 297",
+    "r$ 147",
+    "corta150",
+    "cupom de desconto",
+    "cakto",
+    "comprar o pro",
+    "cortalive",
+    "biblecinemaos",
+    "lhnnexus",
+    "afiado games",
+]
+
 
 @pytest.mark.parametrize(
     "url",
     [
         "https://github.com/SrSatriano",
-        "https://lhnnexus.com/pt/cortalive",
+        "https://srsatriano.github.io/portfolio-matheus-satriano/",
         "http://localhost:3000",
         "mailto:matheussatriano@hotmail.com",
     ],
@@ -54,8 +75,9 @@ def test_svg_escaping_neutralizes_script_injection() -> None:
         "name": "xss-probe",
         "cat": "quant",
         "lang": "Python",
+        "metric": "<script>1</script>",
         "title": '<script>alert("xss")</script>',
-        "summary": 'Payload malicioso " onmouseover="alert(1)" & <img src=x>',
+        "summary": 'Payload " onmouseover="alert(1)" & <img src=x>',
         "highlights": ["<b>teste</b>"],
         "stack": ["Python", "<svg/onload=alert(1)>"],
         "created": "2026-12-22",
@@ -63,93 +85,44 @@ def test_svg_escaping_neutralizes_script_injection() -> None:
     svg = bp.card_svg(bp.THEMES["dark"], sample_project, "dark")
     assert "<script>" not in svg
     assert "<svg/onload" not in svg
-    # Deve continuar sendo XML válido
     ET.fromstring(svg)
 
 
-# --------------------------------------------------------------------------- Contratos & Validação de Catálogo
-
-def test_catalog_contract_is_valid() -> None:
+def test_catalog_contract_is_purely_technical_and_excludes_private_repos() -> None:
     bp.validate_catalog(bp.DATA)
-    names = [p["name"] for p in bp.PROJECTS]
-    assert "BibleCinemaOS-Studio" in names
-    assert "CortaLive-Basico" in names
-    assert "LHN-V90-IA" in names
-    assert len(bp.DATA["protocols"]) == 7
+    names = {p["name"] for p in bp.PROJECTS}
+    assert len(bp.PROJECTS) == 12
+    assert len(bp.PROTOCOLS) == 7
+    assert len(bp.PIPELINE) == 5
+    assert names.isdisjoint(PRIVATE_PERSONAL_REPOS)
 
 
-def test_validate_catalog_rejects_duplicate_repo() -> None:
-    broken = copy.deepcopy(bp.DATA)
-    broken["projects"].append(copy.deepcopy(broken["projects"][0]))
+def test_readme_contains_zero_sales_copy_and_zero_private_repos() -> None:
+    rendered = bp.build_readme_text()
+    lower = rendered.lower()
+    assert "{{" not in rendered and "}}" not in rendered
+    for repo in PRIVATE_PERSONAL_REPOS:
+        assert repo not in lower, f"Repo privado vazado no README: {repo}"
+    for term in FORBIDDEN_SALES_TERMS:
+        assert term not in lower, f"Conteúdo comercial encontrado no README técnico: {term}"
+
+
+def test_validate_catalog_rejects_duplicate_and_unsafe_urls() -> None:
+    dup = copy.deepcopy(bp.DATA)
+    dup["projects"].append(copy.deepcopy(dup["projects"][0]))
     with pytest.raises(ValueError, match="duplicado"):
-        bp.validate_catalog(broken)
+        bp.validate_catalog(dup)
 
-
-def test_validate_catalog_rejects_unknown_category() -> None:
-    broken = copy.deepcopy(bp.DATA)
-    broken["projects"][0]["cat"] = "inexistente"
-    with pytest.raises(ValueError, match="frente desconhecida"):
-        bp.validate_catalog(broken)
-
-
-def test_validate_catalog_rejects_unsafe_demo_url() -> None:
-    broken = copy.deepcopy(bp.DATA)
-    broken["projects"][0]["demo"] = "javascript:alert(1)"
+    xss = copy.deepcopy(bp.DATA)
+    xss["projects"][0]["demo"] = "javascript:alert(1)"
     with pytest.raises(ValueError):
-        bp.validate_catalog(broken)
-
-
-def test_validate_catalog_rejects_invalid_date() -> None:
-    broken = copy.deepcopy(bp.DATA)
-    broken["projects"][0]["created"] = "22/12/2026"
-    with pytest.raises(ValueError):
-        bp.validate_catalog(broken)
-
-
-# --------------------------------------------------------------------------- Regras de Negócio & Artefatos SVG
-
-def test_promo_active_respects_expiration_date() -> None:
-    assert bp.promo_active(date(2026, 11, 20)) is not None
-    assert bp.promo_active(date(2026, 12, 22)) is None
-
-
-@pytest.mark.parametrize("theme", ["dark", "light"])
-def test_all_core_svgs_are_well_formed_xml(theme: str) -> None:
-    t = bp.THEMES[theme]
-    svgs = [
-        bp.banner_svg(t, len(bp.PROJECTS), 11),
-        bp.terminal_svg(t),
-        bp.protocols_svg(t, theme),
-        bp.biblecinema_svg(t, theme),
-        bp.cortalive_svg(t, theme),
-        bp.lhn_svg(t, theme),
-        bp.nexus_svg(t, theme),
-        bp.timeline_svg(t, theme),
-        bp.constellation_svg(t, theme),
-        bp.footer_svg(t),
-    ]
-    for raw in svgs:
-        root = ET.fromstring(raw)
-        assert root.tag.endswith("svg")
-        assert "role" in root.attrib
-        assert "aria-label" in root.attrib
+        bp.validate_catalog(xss)
 
 
 def test_every_generated_svg_artifact_is_valid_xml() -> None:
-    outputs = bp.build_all_artifacts(today=date(2026, 12, 22))
-    svg_count = 0
-    for path, content in outputs.items():
-        if path.suffix == ".svg":
-            svg_count += 1
-            root = ET.fromstring(content)
-            assert root.tag.endswith("svg"), f"SVG inválido: {path}"
-    assert svg_count >= 120
-
-
-def test_readme_render_has_no_unresolved_placeholders() -> None:
-    rendered = bp.build_readme_text(today=date(2026, 12, 22))
-    assert "{{" not in rendered
-    assert "}}" not in rendered
-    assert "BibleCinemaOS Studio Pro" in rendered
-    assert "Protocolos de Engenharia" in rendered
-    assert "CORTA150" not in rendered  # promo expirada em 29/11/2026 não deve aparecer
+    outputs = bp.build_all_artifacts()
+    svg_files = [p for p in outputs if p.suffix == ".svg"]
+    assert len(svg_files) == 32  # 2 temas x (4 core + 12 cards)
+    for path in svg_files:
+        root = ET.fromstring(outputs[path])
+        assert root.tag.endswith("svg"), f"SVG inválido: {path}"
