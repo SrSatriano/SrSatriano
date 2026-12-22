@@ -459,5 +459,149 @@
       "title": "Memórias Persistentes",
       "detail": "Atualização contínua em memorias/ (histórico de decisões, backlog de risco e manual arquitetural vivo)."
     }
+  ],
+  "case_studies": [
+    {
+      "id": "quant-orchestrator",
+      "fig": "FIG. 01",
+      "code": "CS-01",
+      "domain": "Quant & Risk Systems",
+      "title": "Quantitative Trading Terminal & Risk Orchestrator",
+      "visibility": "Private Core",
+      "accent": "#10b981",
+      "summary": "Estação local de pesquisa, replay histórico e execução assistida em mercados perpétuos, isolada em 5 camadas com Risk Engine determinístico e Kill-Switch.",
+      "summaryEn": "Local research, historical replay, and controlled execution workstation for perpetual markets, isolated in 5 layers with a deterministic Risk Engine and Kill-Switch.",
+      "challenge": "Executar pipelines assíncronos de dados REST/WebSocket e inferência de modelos sem permitir que alucinações estatísticas, falhas de rede ou desconexões gerem exposição descontrolada.",
+      "challengeEn": "Running asynchronous REST/WebSocket data pipelines and model inference without letting statistical anomalies, network drops, or fat-finger bugs create uncontrolled exposure.",
+      "architecture": "Orquestração FastAPI desacoplada do painel Next.js e de um cliente móvel na rede local; todo sinal atravessa o Risk Gatekeeper (validação de schema, margem, drawdown diário e cancel-on-disconnect) antes da camada OMS.",
+      "architectureEn": "FastAPI orchestrator decoupled from a Next.js operator surface and a local-network mobile mirror; every signal passes through the Risk Gatekeeper (schema, margin, daily drawdown, cancel-on-disconnect) before OMS routing.",
+      "hardening": [
+        "Chaves de exchange com permissão de saque (Withdraw) desativada por contrato e mantidas fora do repositório",
+        "Trava determinística de perda máxima diária, limite Fat-Finger e comando CLI de Kill-Switch fail-closed",
+        "Workspace local versionável com auditoria append-only e replay determinístico sem look-ahead bias"
+      ],
+      "hardeningEn": [
+        "Exchange API keys scoped with Withdraw disabled by contract and kept strictly outside source control",
+        "Deterministic daily drawdown circuit breaker, Fat-Finger cap, and fail-closed CLI Kill-Switch",
+        "Local auditable workspace with append-only logs and deterministic replay free of look-ahead bias"
+      ],
+      "metrics": ["5 Layers", "Fail-Closed Gate", "Local-First"],
+      "stack": ["Python", "FastAPI", "Next.js", "WebSocket", "Keras/TF", "SQLite"],
+      "diagramNodes": ["WS Market Feed", "Causal Features", "Risk Gatekeeper", "Idempotent OMS", "Audit Replay"]
+    },
+    {
+      "id": "desktop-studio-engine",
+      "fig": "FIG. 02",
+      "code": "CS-02",
+      "domain": "Desktop Systems & AppSec",
+      "title": "Native Desktop Production & MCP Studio Engine",
+      "visibility": "Private Core",
+      "accent": "#38bdf8",
+      "summary": "Aplicação desktop nativa para Windows com orquestração multi-thread, servidor MCP embutido, provedores plugáveis de IA e hardening completo de sistema operacional.",
+      "summaryEn": "Native Windows desktop engine with multi-threaded orchestration, embedded MCP server, pluggable AI providers, and OS-level security hardening.",
+      "challenge": "Evitar congelamento da interface gráfica em pipelines pesados de mídia/IA, reduzir o tempo de inicialização (~13,8s → ~3,6s) e blindar operações de arquivo, uploads e credenciais locais.",
+      "challengeEn": "Preventing UI thread freezes during heavy media/AI pipelines, cutting backend startup time by ~4x (~13.8s → ~3.6s), and hardening local file I/O, uploads, and credential custody.",
+      "architecture": "UI desacoplada executando trabalho pesado em QThreadPool/ProcessPool com RAII estrito, servidor MCP passando pelas mesmas regras de validação de entrada que a interface e empacotamento determinístico com SHA-256.",
+      "architectureEn": "Decoupled UI offloading heavy tasks to worker pools with strict RAII resource cleanup, embedded MCP tools sharing identical input validators with the UI, and SHA-256 verified releases.",
+      "hardening": [
+        "Custódia de segredos exclusivamente via Windows DPAPI; chaves de API enviadas por header (nunca em query string)",
+        "Canonicalização estrita de IDs e caminhos bloqueando ataques de Path Traversal (../) em projetos e previews",
+        "Upload restrito por allowlist de MIME + X-Content-Type-Options: nosniff, sandbox HTML/SVG e contraste WCAG 4.5:1"
+      ],
+      "hardeningEn": [
+        "Secret custody strictly via Windows DPAPI; API keys transmitted in headers, never query strings",
+        "Strict ID and path canonicalization blocking Path Traversal (../) across workspaces and previews",
+        "MIME allowlist uploads with nosniff, HTML/SVG sandboxing, and WCAG 4.5:1 contrast across 35 controls"
+      ],
+      "metrics": ["~4x Faster Boot", "Windows DPAPI", "WCAG 4.5:1"],
+      "stack": ["Python", "PySide6", "MCP", "Windows DPAPI", "FFmpeg", "Pytest"],
+      "diagramNodes": ["Native UI", "Worker Pool", "Path/DPAPI Guard", "MCP Server", "SHA-256 Build"]
+    },
+    {
+      "id": "local-media-pipeline",
+      "fig": "FIG. 03",
+      "code": "CS-03",
+      "domain": "Local AI & Media Engineering",
+      "title": "Offline Audio-Peak & Automated Media Pipeline",
+      "visibility": "Private Core",
+      "accent": "#f59e0b",
+      "summary": "Motor local-first de segmentação de streams e vídeos longos combinando análise acústica de picos, transcrição offline com Whisper e retomada idempotente de jobs.",
+      "summaryEn": "Local-first stream and long-form video segmentation engine combining acoustic peak detection, offline Whisper transcription, and idempotent job resumption.",
+      "challenge": "Processar horas de vídeo em máquinas sem GPU dedicada mantendo uso controlado de memória, privacidade do áudio bruto e resiliência contra interrupções no meio da fila.",
+      "challengeEn": "Processing hours of video on CPU-only workstations with bounded memory, strict local audio privacy, and crash-safe resumption mid-queue.",
+      "architecture": "Pipeline em estágios determinísticos (ingestão em blocos → detecção de picos de energia + eventos → Whisper local → scoring estruturado por schema → render FFmpeg) com checkpoint por segmento.",
+      "architectureEn": "Staged deterministic pipeline (chunked ingestion → energy/event peak scoring → offline Whisper → schema-validated ranking → FFmpeg render) with per-segment checkpointing.",
+      "hardening": [
+        "Transcrição 100% local com Whisper — nenhum áudio bruto deixa a workstation",
+        "Execução de subprocessos FFmpeg via array estático de argumentos (zero shell concatenation)",
+        "Checkpoints idempotentes garantindo retomada limpa sem duplicação de saídas após falha"
+      ],
+      "hardeningEn": [
+        "100% offline Whisper transcription — raw audio never leaves the workstation",
+        "FFmpeg subprocess invocation via static argument arrays (zero shell string concatenation)",
+        "Idempotent checkpoints enabling clean recovery without duplicate artifacts after crashes"
+      ],
+      "metrics": ["CPU-Only", "Offline Whisper", "Idempotent Jobs"],
+      "stack": ["Python", "FFmpeg", "Whisper", "SQLite WAL", "Worker Queue"],
+      "diagramNodes": ["Chunked Ingest", "Peak Scoring", "Offline Whisper", "Schema Ranker", "Safe FFmpeg"]
+    },
+    {
+      "id": "search-aggregator-engine",
+      "fig": "FIG. 04",
+      "code": "CS-04",
+      "domain": "Data Engineering & Search",
+      "title": "Local-First FTS5 Aggregator & Deduplication Engine",
+      "visibility": "Private Core",
+      "accent": "#a78bfa",
+      "summary": "Coletor multi-fonte assíncrono com indexação SQLite FTS5, deduplicação difusa em memória com RapidFuzz, pontuação determinística e painel web local.",
+      "summaryEn": "Asynchronous multi-source collector featuring SQLite FTS5 indexing, fuzzy deduplication with RapidFuzz, deterministic scoring, and a local web dashboard.",
+      "challenge": "Consolidar registros heterogêneos de múltiplas fontes externas removendo duplicatas quase idênticas e filtrando ruído/fraudes sem exigir cluster de banco ou busca na nuvem.",
+      "challengeEn": "Consolidating heterogeneous records from multiple external sources while eliminating near-duplicates and noise/scams without cloud search infrastructure.",
+      "architecture": "Workers agendados em Python gravam em SQLite modo WAL com índices FTS5; a camada de normalização aplica matching difuso (RapidFuzz) e regras de score 0–100 servidas por FastAPI para o cliente Next.js.",
+      "architectureEn": "Scheduled Python workers write into WAL-mode SQLite with FTS5 full-text indexes; normalization applies fuzzy matching (RapidFuzz) and deterministic 0–100 scoring served via FastAPI to Next.js.",
+      "hardening": [
+        "Consultas 100% parametrizadas em SQLite FTS5 e sanitização de payloads externos antes da indexação",
+        "Separação estrita entre configurações de runtime (fora do Git) e código versionado",
+        "Detecção heurística de anomalias + deduplicação determinística impedindo flood de notificações"
+      ],
+      "hardeningEn": [
+        "100% parameterized SQLite FTS5 queries with strict sanitization of untrusted external payloads",
+        "Strict isolation between runtime secrets/configs (gitignored) and versioned source code",
+        "Heuristic anomaly filtering plus deterministic deduplication preventing notification floods"
+      ],
+      "metrics": ["SQLite FTS5/WAL", "RapidFuzz", "Zero Cloud DB"],
+      "stack": ["Python", "FastAPI", "SQLite FTS5", "RapidFuzz", "Next.js"],
+      "diagramNodes": ["Multi-Source Poll", "Payload Sanitizer", "RapidFuzz Dedup", "SQLite FTS5", "Score API"]
+    }
+  ],
+  "readings": [
+    {
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "tag": "Distributed & ACID",
+      "note": "Base de isolamento transacional, replicação, logs append-only e consistência em sistemas críticos.",
+      "noteEn": "Foundation for transactional isolation, replication, append-only logs, and consistency in critical systems."
+    },
+    {
+      "title": "Systems Performance",
+      "author": "Brendan Gregg",
+      "tag": "Kernel & eBPF",
+      "note": "Metodologia de medição antes de otimizar, flame graphs, latência de rede e observabilidade via eBPF.",
+      "noteEn": "Measure-first methodology, flame graphs, network latency profiling, and kernel observability via eBPF."
+    },
+    {
+      "title": "OWASP ASVS, MASVS & LLM Top 10",
+      "author": "OWASP Foundation",
+      "tag": "AppSec Baseline",
+      "note": "Referência direta para contratos de segurança Web, APIs multi-tenant, Mobile e guardrails de agentes IA.",
+      "noteEn": "Direct baseline for Web security contracts, multi-tenant APIs, Mobile custody, and LLM agent guardrails."
+    },
+    {
+      "title": "C++ Concurrency in Action",
+      "author": "Anthony Williams",
+      "tag": "Low-Latency C++20",
+      "note": "Modelo de memória, atomics, estruturas lock-free e prevenção de data races em caminhos críticos.",
+      "noteEn": "Memory model, atomics, lock-free data structures, and data-race prevention in hot paths."
+    }
   ]
 }

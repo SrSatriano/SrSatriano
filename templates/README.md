@@ -4,6 +4,18 @@
 
 {{pic:banner.svg|Matheus Rodrigues Satriano: Engenharia de Sistemas, Baixa Latência, IA Local e Cibersegurança}}
 
+<br/>
+
+<samp>
+  <a href="https://srsatriano.github.io/portfolio-matheus-satriano/">portfolio</a> ·
+  <a href="#panorama">overview</a> ·
+  <a href="#escopos-privados">private-scopes</a> ·
+  <a href="#protocolos">appsec-protocols</a> ·
+  <a href="#modulos">open-source</a> ·
+  <a href="#arquitetura">architecture</a> ·
+  <a href="#atividade">activity</a>
+</samp>
+
 <br/><br/>
 
 <a href="https://srsatriano.github.io/portfolio-matheus-satriano/"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Interativo-Precision_Lab-10b981?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio técnico interativo" /></a>
@@ -15,9 +27,15 @@
 
 {{STATS}}
 
+<br/><br/>
+
+<sub><code>.cpp</code> · <code>.rs</code> · <code>.py</code> · <code>.ts</code> · <code>.kt</code> · <code>.luau</code> · <code>.bpf.c</code> · <code>.sql</code></sub>
+
 </div>
 
 <br/>
+
+<a id="panorama"></a>
 
 ## Engenharia & Foco Técnico
 
@@ -25,12 +43,24 @@ Sou **Matheus Rodrigues Satriano**, graduando em **Ciência da Computação** e 
 
 Trabalho com uma disciplina direta: **contratos formais antes de código, TDD com casos de abuso, isolamento estrito de falhas e execução local-first** sempre que o dado não precisa deixar a máquina.
 
+{{BENTO_OVERVIEW}}
+
 | Frente | Como vira arquitetura | Stack core |
 |---|---|---|
 | ⚡ **Baixa latência & Quant** | Order book preço-tempo, kernels vetoriais AVX-512, terminais de risco e simulações sem look-ahead bias | `C++20` `Rust` `SIMD` `Python` |
 | 🛡️ **Cibersegurança & Governança** | Zero Trust, allowlist de protocolos, CSP, RLS multi-tenant, partidas dobradas ACID, DPAPI e testes hostis | `OWASP` `TDD` `CI` `SAST` |
 | 🧠 **IA local & Guardrails** | RAG híbrido (BM25 + RRF) 100% offline, gateways OpenAI-compatíveis e validação determinística antes de executar ações | `Python` `SQLite FTS5` `Ollama` `vLLM` |
 | 🛠️ **Sistemas, Kernel & Infra** | Roteadores de log com compressão Zstd, telemetria de latência via eBPF no kernel e isolamento de agentes em micro-VMs | `Rust` `eBPF (C)` `QEMU/KVM` `Zstd` |
+
+---
+
+<a id="escopos-privados"></a>
+
+## 🔒 Arquiteturas de Sistemas Privados (Escopo Público)
+
+Os **{{CASE_COUNT}} sistemas pessoais e proprietários completos permanecem em repositórios privados**. Abaixo está apenas o **escopo arquitetural e o hardening técnico** aplicado em cada projeto — com diagramas interativos completos no [Portfólio Precision Lab](https://srsatriano.github.io/portfolio-matheus-satriano/#estudos).
+
+{{PRIVATE_SCOPES_TABLE}}
 
 ---
 
@@ -51,7 +81,7 @@ Cada sistema é projetado sob **{{PROTO_COUNT}} protocolos de domínio** orienta
 {{PROTOCOLS_TABLE}}
 
 <details>
-<summary><b>⚙️ Pipeline Governado de 5 Fases & Memórias Persistentes</b></summary>
+<summary><b>⚙️ Pipeline Governado de 5 Fases &amp; Memórias Persistentes</b></summary>
 
 <br/>
 
@@ -129,6 +159,14 @@ Seleção curada dos **{{COUNT}} repositórios técnicos** com código executáv
 ## 📈 Atividade & Contato
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SrSatriano/SrSatriano/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SrSatriano/SrSatriano/output/github-contribution-grid-snake.svg" />
+  <img alt="Gráfico de contribuições animado (snake)" src="https://raw.githubusercontent.com/SrSatriano/SrSatriano/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SrSatriano&theme=default" />

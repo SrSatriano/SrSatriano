@@ -5,6 +5,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/banner.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/banner.svg" /><img src="assets/dark/banner.svg" alt="Matheus Rodrigues Satriano: Engenharia de Sistemas, Baixa Latência, IA Local e Cibersegurança" width="100%" /></picture>
 
+<br/>
+
+<samp>
+  <a href="https://srsatriano.github.io/portfolio-matheus-satriano/">portfolio</a> ·
+  <a href="#panorama">overview</a> ·
+  <a href="#escopos-privados">private-scopes</a> ·
+  <a href="#protocolos">appsec-protocols</a> ·
+  <a href="#modulos">open-source</a> ·
+  <a href="#arquitetura">architecture</a> ·
+  <a href="#atividade">activity</a>
+</samp>
+
 <br/><br/>
 
 <a href="https://srsatriano.github.io/portfolio-matheus-satriano/"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Interativo-Precision_Lab-10b981?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio técnico interativo" /></a>
@@ -14,15 +26,21 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/m%C3%B3dulos%20curados-12%20MIT-10b981?style=flat-square" alt="módulos curados: 12 MIT" />
+<img src="https://img.shields.io/badge/m%C3%B3dulos%20MIT-12%20p%C3%BAblicos-10b981?style=flat-square" alt="módulos MIT: 12 públicos" />
+<img src="https://img.shields.io/badge/escopos%20privados-4%20case%20studies-f59e0b?style=flat-square" alt="escopos privados: 4 case studies" />
 <img src="https://img.shields.io/badge/protocolos%20AppSec-7-38bdf8?style=flat-square" alt="protocolos AppSec: 7" />
 <img src="https://img.shields.io/badge/CI%20automatizado-10%2F12-2dd4bf?style=flat-square" alt="CI automatizado: 10/12" />
 <img src="https://img.shields.io/badge/linguagens%20core-5-a78bfa?style=flat-square" alt="linguagens core: 5" />
-<img src="https://img.shields.io/badge/postura-Zero%20Trust%20%C2%B7%20Local--First-f59e0b?style=flat-square" alt="postura: Zero Trust · Local-First" />
+
+<br/><br/>
+
+<sub><code>.cpp</code> · <code>.rs</code> · <code>.py</code> · <code>.ts</code> · <code>.kt</code> · <code>.luau</code> · <code>.bpf.c</code> · <code>.sql</code></sub>
 
 </div>
 
 <br/>
+
+<a id="panorama"></a>
 
 ## Engenharia & Foco Técnico
 
@@ -30,12 +48,40 @@ Sou **Matheus Rodrigues Satriano**, graduando em **Ciência da Computação** e 
 
 Trabalho com uma disciplina direta: **contratos formais antes de código, TDD com casos de abuso, isolamento estrito de falhas e execução local-first** sempre que o dado não precisa deixar a máquina.
 
+<table>
+<thead><tr>
+<th width="34%" align="left">⚡ Open-Source Core (MIT)</th>
+<th width="33%" align="left">🔒 Private Architecture Scopes</th>
+<th width="33%" align="left">🛡️ AppSec &amp; Governance</th>
+</tr></thead>
+<tbody><tr>
+<td valign="top">• <a href="https://github.com/SrSatriano/ultra-low-latency-order-book-engine"><b>Order Book Matching Engine</b></a> <code>C++</code><br/>• <a href="https://github.com/SrSatriano/avx512-options-pricing-engine"><b>AVX-512 Options Pricing</b></a> <code>C++</code><br/>• <a href="https://github.com/SrSatriano/unified-trading-super-terminal"><b>Unified Trading Terminal</b></a> <code>Rust</code><br/>• <a href="https://github.com/SrSatriano/local-rag-second-mind-vault"><b>Second Mind Local RAG</b></a> <code>Python</code></td>
+<td valign="top">• <code>CS-01</code> <a href="https://srsatriano.github.io/portfolio-matheus-satriano/#estudos"><b>Quantitative Trading Terminal &amp; Risk Orchestrator</b></a><br/>• <code>CS-02</code> <a href="https://srsatriano.github.io/portfolio-matheus-satriano/#estudos"><b>Native Desktop Production &amp; MCP Studio Engine</b></a><br/>• <code>CS-03</code> <a href="https://srsatriano.github.io/portfolio-matheus-satriano/#estudos"><b>Offline Audio-Peak &amp; Automated Media Pipeline</b></a><br/>• <code>CS-04</code> <a href="https://srsatriano.github.io/portfolio-matheus-satriano/#estudos"><b>Local-First FTS5 Aggregator &amp; Deduplication Engine</b></a></td>
+<td valign="top">• <code>P-01</code> <b>SaaS Multi-Tenant</b> — OWASP Top 10<br/>• <code>P-02</code> <b>Web Zero-Trust</b> — OWASP Web Top 10<br/>• <code>P-03</code> <b>FinTech &amp; ACID</b> — PCI-DSS v4.0<br/>• <code>P-04</code> <b>IA &amp; Quant</b> — OWASP LLM Top 10<br/>• <a href="#protocolos"><i>+ 3 protocolos (P-05..P-07) ↓</i></a></td>
+</tr></tbody>
+</table>
+
 | Frente | Como vira arquitetura | Stack core |
 |---|---|---|
 | ⚡ **Baixa latência & Quant** | Order book preço-tempo, kernels vetoriais AVX-512, terminais de risco e simulações sem look-ahead bias | `C++20` `Rust` `SIMD` `Python` |
 | 🛡️ **Cibersegurança & Governança** | Zero Trust, allowlist de protocolos, CSP, RLS multi-tenant, partidas dobradas ACID, DPAPI e testes hostis | `OWASP` `TDD` `CI` `SAST` |
 | 🧠 **IA local & Guardrails** | RAG híbrido (BM25 + RRF) 100% offline, gateways OpenAI-compatíveis e validação determinística antes de executar ações | `Python` `SQLite FTS5` `Ollama` `vLLM` |
 | 🛠️ **Sistemas, Kernel & Infra** | Roteadores de log com compressão Zstd, telemetria de latência via eBPF no kernel e isolamento de agentes em micro-VMs | `Rust` `eBPF (C)` `QEMU/KVM` `Zstd` |
+
+---
+
+<a id="escopos-privados"></a>
+
+## 🔒 Arquiteturas de Sistemas Privados (Escopo Público)
+
+Os **4 sistemas pessoais e proprietários completos permanecem em repositórios privados**. Abaixo está apenas o **escopo arquitetural e o hardening técnico** aplicado em cada projeto — com diagramas interativos completos no [Portfólio Precision Lab](https://srsatriano.github.io/portfolio-matheus-satriano/#estudos).
+
+| Código | Sistema (Escopo Arquitetural) | Domínio | Hardening Principal | Repositório |
+|:---:|---|---|---|:---:|
+| `CS-01` | **Quantitative Trading Terminal & Risk Orchestrator** | Quant & Risk Systems | Chaves de exchange com permissão de saque (Withdraw) desativada por contrato e mantidas fora do repositório | `Private Core` |
+| `CS-02` | **Native Desktop Production & MCP Studio Engine** | Desktop Systems & AppSec | Custódia de segredos exclusivamente via Windows DPAPI; chaves de API enviadas por header (nunca em query string) | `Private Core` |
+| `CS-03` | **Offline Audio-Peak & Automated Media Pipeline** | Local AI & Media Engineering | Transcrição 100% local com Whisper — nenhum áudio bruto deixa a workstation | `Private Core` |
+| `CS-04` | **Local-First FTS5 Aggregator & Deduplication Engine** | Data Engineering & Search | Consultas 100% parametrizadas em SQLite FTS5 e sanitização de payloads externos antes da indexação | `Private Core` |
 
 ---
 
@@ -64,7 +110,7 @@ Cada sistema é projetado sob **7 protocolos de domínio** orientados a **Anti-V
 | `P-07` | **Jogos & Sistemas Tempo Real (Luau)** | `Server Authority · --!strict · 60 Hz` | Luau --!strict, Single-Script Architecture, Trove/Maid contra leaks, autoridade absoluta do servidor e defesa contra NaN, exploits e duping. |
 
 <details>
-<summary><b>⚙️ Pipeline Governado de 5 Fases & Memórias Persistentes</b></summary>
+<summary><b>⚙️ Pipeline Governado de 5 Fases &amp; Memórias Persistentes</b></summary>
 
 <br/>
 
@@ -159,6 +205,14 @@ Seleção curada dos **12 repositórios técnicos** com código executável, ben
 ## 📈 Atividade & Contato
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SrSatriano/SrSatriano/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SrSatriano/SrSatriano/output/github-contribution-grid-snake.svg" />
+  <img alt="Gráfico de contribuições animado (snake)" src="https://raw.githubusercontent.com/SrSatriano/SrSatriano/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SrSatriano&theme=default" />

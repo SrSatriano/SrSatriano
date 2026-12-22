@@ -13,7 +13,8 @@ templates/README.md ──┘                                                 �
                                                                         └──► README.md
 ```
 
-- **Fonte única de verdade:** `data/projects.json` mantém exatamente os **12 módulos open-source MIT**, os **7 protocolos de engenharia/cibersegurança (`P-01`..`P-07`)** com snippets de contratos e vetores de abuso, e o **Pipeline Governado de 5 Fases**. O mesmo JSON alimenta o portfólio `portfolio-matheus-satriano/data/catalog.json`.
+- **Fonte única de verdade:** `data/projects.json` mantém os **12 módulos open-source MIT**, os **4 escopos arquiteturais privados (`CS-01`..`CS-04`, `Private Core`)**, os **7 protocolos de engenharia/cibersegurança (`P-01`..`P-07`)**, o **Pipeline Governado de 5 Fases** e as **4 referências técnicas (`readings`)**. O mesmo JSON alimenta o portfólio `portfolio-matheus-satriano/data/catalog.json`.
+- **Automação de Atividade:** `.github/workflows/snake.yml` gera diariamente os SVGs dark/light do Contribution Snake na branch `output` via `Platane/snk/svg-only@v3`.
 
 ## 3. Postura de Segurança, Privacidade & Anti-Regressão
 - **Allowlist de URLs (`validate_url`):** aceita apenas `https:`, `http:` e `mailto:`.

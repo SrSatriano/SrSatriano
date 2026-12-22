@@ -26,7 +26,10 @@ CATS: OrderedDict[str, dict[str, Any]] = OrderedDict((c["id"], c) for c in DATA[
 PROJECTS: list[dict[str, Any]] = DATA["projects"]
 PROTOCOLS: list[dict[str, Any]] = DATA.get("protocols", [])
 PIPELINE: list[dict[str, Any]] = DATA.get("pipeline", [])
+CASE_STUDIES: list[dict[str, Any]] = DATA.get("case_studies", [])
+READINGS: list[dict[str, Any]] = DATA.get("readings", [])
 GH = f"https://github.com/{OWNER}"
+PORTFOLIO_URL = f"https://{OWNER.lower()}.github.io/portfolio-matheus-satriano/"
 
 ALLOWED_URL_SCHEMES = frozenset({"https", "http", "mailto"})
 
@@ -173,6 +176,17 @@ def validate_catalog(data: dict[str, Any]) -> None:
         for repo in proto.get("repos", []):
             if repo not in name_set:
                 raise ValueError(f"protocolo {proto['id']} referencia repo inexistente: {repo}")
+
+    seen_cs: set[str] = set()
+    for cs in data.get("case_studies", []):
+        cid = cs.get("id")
+        if not cid or cid in seen_cs:
+            raise ValueError(f"case_study id inválido ou duplicado: {cid!r}")
+        seen_cs.add(cid)
+        if cs.get("visibility") != "Private Core":
+            raise ValueError(f"case_study {cid} deve declarar visibility='Private Core'")
+        if len(cs.get("diagramNodes", [])) != 5:
+            raise ValueError(f"case_study {cid} precisa de 5 diagramNodes")
 
 
 # --------------------------------------------------------------------------- utilidades SVG
@@ -356,7 +370,7 @@ def banner_svg(t: dict[str, Any], n_public: int, n_ci: int) -> str:
   <text x="52" y="72" fill="{t['accent']}" font-family="{MONO}" font-size="13" letter-spacing="1.8">$ whoami --strict --zero-trust<tspan fill="{t['accent']}">▍<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
   <text x="52" y="132" fill="url(#title)" font-family="{SANS}" font-size="46" font-weight="800">Matheus Rodrigues Satriano</text>
   <text x="52" y="169" fill="{t['body']}" font-family="{SANS}" font-size="19.5">Engenharia de Sistemas · Baixa Latência · IA Local · Cibersegurança</text>
-  <text x="52" y="204" fill="{t['muted']}" font-family="{MONO}" font-size="13">{len(PROTOCOLS)} protocolos AppSec · {n_public} módulos MIT curados · {n_ci} pipelines CI · local-first</text>
+  <text x="52" y="204" fill="{t['muted']}" font-family="{MONO}" font-size="13">{len(PROTOCOLS)} protocolos AppSec · {n_public} módulos MIT · {len(CASE_STUDIES)} escopos privados · {n_ci} CI</text>
   <line x1="52" y1="228" x2="720" y2="228" stroke="{t['stroke']}"/>
   {"".join(chip_svg)}
   {"".join(depth_svg)}
@@ -603,13 +617,60 @@ def shield(label: str, message: str, color: str) -> str:
 
 def stats_md(n: int, n_langs: int, n_ci: int) -> str:
     items = [
-        ("módulos curados", f"{n} MIT", "#10b981"),
+        ("módulos MIT", f"{n} públicos", "#10b981"),
+        ("escopos privados", f"{len(CASE_STUDIES)} case studies", "#f59e0b"),
         ("protocolos AppSec", str(len(PROTOCOLS)), "#38bdf8"),
         ("CI automatizado", f"{n_ci}/{n}", "#2dd4bf"),
         ("linguagens core", str(n_langs), "#a78bfa"),
-        ("postura", "Zero Trust · Local-First", "#f59e0b"),
     ]
     return "\n".join(f'<img src="{shield(l, m, c)}" alt="{x(l)}: {x(m)}" />' for l, m, c in items)
+
+
+def bento_overview_md() -> str:
+    """Tabela Bento de 3 colunas inspirada em perfis técnicos minimalistas (simonw / antfu)."""
+    top_mit = [p for p in PROJECTS if p.get("featured")][:4]
+    col_mit = "<br/>".join(
+        f'• <a href="{repo_url(p["name"])}"><b>{x(p["title"])}</b></a> <code>{x(p["lang"])}</code>'
+        for p in top_mit
+    )
+    col_priv = "<br/>".join(
+        f'• <code>{x(cs["code"])}</code> <a href="{PORTFOLIO_URL}#estudos"><b>{x(cs["title"])}</b></a>'
+        for cs in CASE_STUDIES
+    )
+    col_proto = "<br/>".join(
+        f'• <code>{x(pr["code"])}</code> <b>{x(pr["short"])}</b> — {x(pr["standard"].split("·")[0].strip())}'
+        for pr in PROTOCOLS[:4]
+    ) + f'<br/>• <a href="#protocolos"><i>+ {len(PROTOCOLS) - 4} protocolos (P-05..P-07) ↓</i></a>'
+
+    return (
+        "<table>\n"
+        "<thead><tr>\n"
+        '<th width="34%" align="left">⚡ Open-Source Core (MIT)</th>\n'
+        '<th width="33%" align="left">🔒 Private Architecture Scopes</th>\n'
+        '<th width="33%" align="left">🛡️ AppSec &amp; Governance</th>\n'
+        "</tr></thead>\n"
+        "<tbody><tr>\n"
+        f'<td valign="top">{col_mit}</td>\n'
+        f'<td valign="top">{col_priv}</td>\n'
+        f'<td valign="top">{col_proto}</td>\n'
+        "</tr></tbody>\n"
+        "</table>"
+    )
+
+
+def private_scopes_table_md() -> str:
+    lines = [
+        "| Código | Sistema (Escopo Arquitetural) | Domínio | Hardening Principal | Repositório |",
+        "|:---:|---|---|---|:---:|",
+    ]
+    for cs in CASE_STUDIES:
+        code = cs["code"]
+        title = cs["title"]
+        domain = cs["domain"]
+        hard = cs["hardening"][0]
+        vis = cs["visibility"]
+        lines.append(f"| `{code}` | **{title}** | {domain} | {hard} | `{vis}` |")
+    return "\n".join(lines)
 
 
 def protocols_table_md() -> str:
@@ -682,10 +743,13 @@ def build_readme_text() -> str:
     return render_readme(
         {
             "STATS": stats_md(n, len(langs), n_ci),
+            "BENTO_OVERVIEW": bento_overview_md(),
+            "PRIVATE_SCOPES_TABLE": private_scopes_table_md(),
             "PROTOCOLS_TABLE": protocols_table_md(),
             "FLAGSHIP_CARDS": flagship_cards_md(),
             "MODULES_TABLE": modules_table_md(),
             "COUNT": str(n),
+            "CASE_COUNT": str(len(CASE_STUDIES)),
             "CI_COUNT": str(n_ci),
             "PROTO_COUNT": str(len(PROTOCOLS)),
             "UPDATED": fmt_date(DATA["updated"]),

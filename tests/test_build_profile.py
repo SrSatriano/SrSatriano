@@ -94,6 +94,9 @@ def test_catalog_contract_is_purely_technical_and_excludes_private_repos() -> No
     assert len(bp.PROJECTS) == 12
     assert len(bp.PROTOCOLS) == 7
     assert len(bp.PIPELINE) == 5
+    assert len(bp.CASE_STUDIES) == 4
+    assert len(bp.READINGS) == 4
+    assert all(cs["visibility"] == "Private Core" for cs in bp.CASE_STUDIES)
     assert names.isdisjoint(PRIVATE_PERSONAL_REPOS)
 
 
@@ -101,6 +104,9 @@ def test_readme_contains_zero_sales_copy_and_zero_private_repos() -> None:
     rendered = bp.build_readme_text()
     lower = rendered.lower()
     assert "{{" not in rendered and "}}" not in rendered
+    assert "<samp>" in rendered
+    for code in ("cs-01", "cs-02", "cs-03", "cs-04"):
+        assert code in lower, f"Escopo privado ausente no README: {code}"
     for repo in PRIVATE_PERSONAL_REPOS:
         assert repo not in lower, f"Repo privado vazado no README: {repo}"
     for term in FORBIDDEN_SALES_TERMS:

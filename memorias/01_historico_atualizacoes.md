@@ -1,5 +1,18 @@
 # Histórico de Atualizações — Perfil GitHub `@SrSatriano`
 
+## [2026-12-22 - PROFILE-GOV-03] Padrões Elite GitHub (`antfu`/`simonw`/`Caneco`), Escopos Privados e Contribution Snake CI
+
+- **Arquivos Afetados:**
+  - `data/projects.json`, `scripts/build_profile.py`, `templates/README.md`, `README.md`
+  - `.github/workflows/snake.yml` (novo workflow GitHub Actions com `Platane/snk/svg-only@v3`)
+  - `assets/{dark,light}/banner.svg`, `tests/test_build_profile.py`
+- **O que foi feito:**
+  - Adicionada seção pública **Arquiteturas de Sistemas Privados (Escopo Público)** documentando os 4 case studies arquiteturais (`CS-01`..`CS-04`, visibilidade `Private Core`), preservando os 6 repositórios pessoais estritamente privados e sem qualquer link ou slug privado exposto.
+  - Elevação visual inspirada nos melhores perfis técnicos do GitHub: barra de navegação `<samp>` monospace (`antfu`), linha de extensões core (`.cpp · .rs · .py · .ts · .kt · .luau · .bpf.c · .sql`, `Caneco`), tabela Bento técnica de 3 colunas (`Open-Source MIT` | `Private Architecture Scopes` | `AppSec & Governance`, `simonw`) e gráfico animado **Contribution Snake** dark/light automatizado via Actions (`output` branch).
+  - Expandida a suíte `tests/test_build_profile.py` validando `case_studies`, `readings`, presença de `<samp>` e manutenção de zero vazamentos de repos privados ou copy comercial.
+- **Validação:**
+  - 18/18 testes passando em `pytest` + `build_profile.py --check` (33 artefatos sincronizados).
+
 ## [2026-12-22 - PROFILE-GOV-02] Perfil 100% Técnico, Remoção de Vendas e Proteção de Repositórios Privados
 
 - **Arquivos Afetados:**
